@@ -1,0 +1,647 @@
+/*
+╔══════════════════════════════════════════════════════════════════════╗
+║                    MEDILAB TECH — COMPOSANTS                        ║
+║         Boutons, Cards, Navbar, Footer, ECG, Loader, WhatsApp       ║
+╚══════════════════════════════════════════════════════════════════════╝
+*/
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   BOUTONS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  white-space: nowrap;
+}
+
+/* Bouton primaire (vert gradient) */
+.btn--primary {
+  background: var(--gradient-green);
+  color: var(--blue-tech);
+  box-shadow: var(--shadow-card);
+}
+
+.btn--primary:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+  color: var(--blue-tech);
+}
+
+/* Bouton secondaire (outline vert) */
+.btn--secondary {
+  background: transparent;
+  color: var(--green-med);
+  border: 2px solid var(--green-med);
+}
+
+.btn--secondary:hover {
+  background: var(--green-med);
+  color: var(--blue-tech);
+  transform: translateY(-2px);
+}
+
+/* Bouton CTA urgence (gold gradient) */
+.btn--cta {
+  background: var(--gradient-gold);
+  color: var(--blue-tech);
+  padding: 16px 40px;
+  font-size: 1.1rem;
+  box-shadow: var(--shadow-card);
+}
+
+.btn--cta:hover {
+  filter: brightness(1.15);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(212, 160, 23, 0.4);
+  color: var(--blue-tech);
+}
+
+/* Bouton blanc (pour fonds sombres) */
+.btn--white {
+  background: #FFFFFF;
+  color: var(--blue-tech);
+  border: 2px solid #FFFFFF;
+}
+
+.btn--white:hover {
+  background: transparent;
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+/* Bouton large (full width mobile) */
+.btn--large {
+  padding: 18px 48px;
+  font-size: 1.125rem;
+}
+
+@media (max-width: 768px) {
+  .btn--large {
+    width: 100%;
+    padding: 16px 24px;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   CARDS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.card {
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-md);
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(0, 200, 150, 0.20);
+  transition: var(--transition-smooth);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--green-med);
+}
+
+.card__icon {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-sm);
+  display: block;
+}
+
+.card__number {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background: var(--gradient-green);
+  color: var(--blue-tech);
+  border-radius: var(--radius-circle);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.125rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-sm);
+}
+
+.card__title {
+  font-size: 1.5rem;
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-sm);
+}
+
+.card__description {
+  color: var(--steel-gray);
+  line-height: 1.7;
+  margin-bottom: var(--spacing-md);
+  flex-grow: 1;
+}
+
+.card__link {
+  color: var(--green-med);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.card__link:hover {
+  color: var(--cyan-electric);
+  gap: 12px;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   NAVBAR
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: var(--z-navbar);
+  background: transparent;
+  transition: var(--transition-smooth);
+  padding: var(--spacing-sm) 0;
+}
+
+.navbar.scrolled {
+  background: rgba(244, 247, 252, 0.97);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 4px 20px rgba(10, 31, 68, 0.08);
+}
+
+.navbar__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+.navbar__logo img {
+  height: 50px;
+  width: auto;
+}
+
+@media (max-width: 768px) {
+  .navbar__logo img {
+    height: 40px;
+  }
+}
+
+.navbar__menu {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  list-style: none;
+  margin: 0;
+}
+
+.navbar__menu li {
+  margin: 0;
+}
+
+.navbar__menu a {
+  color: var(--blue-tech);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  transition: var(--transition-fast);
+}
+
+.navbar__menu a:hover,
+.navbar__menu a.active {
+  color: var(--green-med);
+  background: rgba(0, 200, 150, 0.1);
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #FFFFFF;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  min-width: 220px;
+  padding: var(--spacing-xs) 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: var(--transition-smooth);
+  z-index: var(--z-dropdown);
+  list-style: none;
+  margin: 0;
+}
+
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-menu li {
+  margin: 0;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 12px 20px;
+  color: var(--blue-tech);
+  border-radius: 0;
+}
+
+.dropdown-menu a:hover {
+  background: var(--green-med);
+  color: #FFFFFF;
+}
+
+/* Navbar actions */
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.navbar__cta {
+  padding: 10px 24px;
+  font-size: 0.9rem;
+}
+
+/* Hamburger menu (mobile) */
+.navbar__hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.navbar__hamburger span {
+  width: 28px;
+  height: 3px;
+  background: var(--blue-tech);
+  border-radius: 2px;
+  transition: var(--transition-smooth);
+}
+
+@media (max-width: 1024px) {
+  .navbar__menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 300px;
+    height: 100vh;
+    background: var(--blue-tech);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 100px var(--spacing-md) var(--spacing-md);
+    gap: var(--spacing-sm);
+    transition: var(--transition-smooth);
+    box-shadow: -5px 0 20px rgba(0, 0, 0, 0.3);
+  }
+
+  .navbar__menu.active {
+    right: 0;
+  }
+
+  .navbar__menu a {
+    color: var(--white-tech);
+    width: 100%;
+  }
+
+  .navbar__menu a:hover,
+  .navbar__menu a.active {
+    background: rgba(0, 200, 150, 0.2);
+    color: var(--green-med);
+  }
+
+  .dropdown-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    background: rgba(0, 0, 0, 0.2);
+    margin-top: var(--spacing-xs);
+  }
+
+  .dropdown-menu a {
+    color: var(--white-tech);
+    padding-left: 32px;
+  }
+
+  .navbar__hamburger {
+    display: flex;
+  }
+
+  .navbar__hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+  }
+
+  .navbar__hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .navbar__hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+  }
+
+  .navbar__cta {
+    display: none;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   FOOTER
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.footer {
+  background: var(--footer-dark);
+  color: var(--white-tech);
+  padding-top: 0;
+}
+
+.footer__ecg {
+  width: 100%;
+  height: 60px;
+  margin-bottom: var(--spacing-lg);
+}
+
+.footer__ecg svg {
+  width: 100%;
+  height: 100%;
+}
+
+.footer__ecg path {
+  stroke: var(--green-med);
+  stroke-width: 2;
+  fill: none;
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  animation: ecgAnimate 4s linear infinite;
+}
+
+.footer__content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+}
+
+@media (min-width: 481px) {
+  .footer__content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1025px) {
+  .footer__content {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.footer__column h4 {
+  color: var(--green-med);
+  font-size: 1.125rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.footer__column p,
+.footer__column li {
+  color: var(--link-footer);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.footer__column ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer__column li {
+  margin-bottom: var(--spacing-xs);
+}
+
+.footer__column a {
+  color: var(--link-footer);
+  transition: var(--transition-fast);
+}
+
+.footer__column a:hover {
+  color: var(--green-med);
+}
+
+.footer__social {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-sm);
+}
+
+.footer__social a {
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 200, 150, 0.1);
+  border-radius: var(--radius-circle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--green-med);
+  font-size: 1.25rem;
+  transition: var(--transition-fast);
+}
+
+.footer__social a:hover {
+  background: var(--green-med);
+  color: var(--blue-tech);
+  transform: translateY(-3px);
+}
+
+.footer__bottom {
+  border-top: 1px solid rgba(0, 200, 150, 0.15);
+  padding: var(--spacing-md) 0;
+  text-align: center;
+}
+
+.footer__bottom p {
+  color: var(--link-footer);
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   ECG SÉPARATEUR
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.ecg-separator {
+  width: 100%;
+  height: 60px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ecg-separator svg {
+  width: 100%;
+  height: 100%;
+}
+
+.ecg-separator path {
+  stroke: var(--green-med);
+  stroke-width: 2;
+  fill: none;
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  animation: ecgAnimate 3s linear infinite;
+}
+
+/* ECG dans le hero — positionné en bas */
+.ecg-separator--hero {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   LOADER
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: var(--blue-tech);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: var(--z-loader);
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.loader.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.loader__logo {
+  width: 150px;
+  height: auto;
+  margin-bottom: var(--spacing-md);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.loader__ecg {
+  width: 300px;
+  height: 60px;
+  max-width: 90%;
+}
+
+.loader__ecg svg {
+  width: 100%;
+  height: 100%;
+}
+
+.loader__ecg path {
+  stroke: var(--green-med);
+  stroke-width: 2;
+  fill: none;
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  animation: ecgAnimateOnce 1.5s ease-out forwards;
+}
+
+@keyframes ecgAnimateOnce {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   WHATSAPP FLOTTANT
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: var(--z-whatsapp);
+  width: 60px;
+  height: 60px;
+  background: var(--whatsapp-green);
+  border-radius: var(--radius-circle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+  animation: whatsappPulse 2.5s ease-in-out infinite;
+  text-decoration: none;
+  color: #FFFFFF;
+  font-size: 2rem;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  color: #FFFFFF;
+}
+
+/* Tooltip WhatsApp */
+.whatsapp-float::before {
+  content: "Parler à un conseiller";
+  position: absolute;
+  right: 70px;
+  background: var(--blue-tech);
+  color: var(--white-tech);
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  font-size: 0.875rem;
+  font-family: var(--font-body);
+  opacity: 0;
+  visibility: hidden;
+  transition: var(--transition-fast);
+  box-shadow: var(--shadow-card);
+}
+
+.whatsapp-float:hover::before {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (max-width: 768px) {
+  .whatsapp-float {
+    width: 55px;
+    height: 55px;
+    bottom: 20px;
+    right: 20px;
+    font-size: 1.75rem;
+  }
+
+  .whatsapp-float::before {
+    display: none;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   FIN DU FICHIER COMPONENTS.CSS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */

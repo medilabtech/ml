@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SOLUTIONS — Numérisation complète de structures de santé au Mali. Du papier au 100% digital. Dossiers patients, gestion médicale, finances.">
+  <meta name="keywords" content="logiciel médical Mali, numérisation santé, dossier patient numérique Afrique">
+  <meta name="author" content="MEDILAB TECH">
+  
+  <title>SOLUTIONS — Numérisation Complète de Structures de Santé | MEDILAB TECH</title>
+  
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/solutions.css">
+  
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader">
+    <img src="assets/images/logo.png" alt="MEDILAB TECH Logo" class="loader__logo">
+    <div class="loader__ecg">
+      <svg viewBox="0 0 1200 80" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 L200,40 L220,20 L240,60 L260,30 L280,50 L300,40 L500,40 L520,10 L540,70 L560,40 L800,40 L820,25 L840,55 L860,40 L1200,40"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar__container">
+      <a href="index.html" class="navbar__logo">
+        <img src="assets/images/logo.png" alt="MEDILAB TECH">
+      </a>
+
+      <ul class="navbar__menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="a-propos.html">À Propos</a></li>
+        <li class="dropdown">
+          <a href="services.html">Services</a>
+          <ul class="dropdown-menu">
+            <li><a href="academy.html">ACADEMY</a></li>
+            <li><a href="solutions.html" class="active">SOLUTIONS</a></li>
+            <li><a href="data.html">DATA</a></li>
+            <li><a href="community.html">COMMUNITY</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="navbar__actions">
+        <a href="https://wa.me/22370735295" class="btn btn--primary navbar__cta" target="_blank">Rejoindre</a>
+        <button class="navbar__hamburger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. HERO — HOOK -->
+  <section class="hero-sales section--dark">
+    <div class="container">
+      <div class="hero-sales__content text-center" data-aos="fade-up">
+        <div class="hero-sales__badge">SOLUTIONS</div>
+        <h1>
+          Tu perds des dossiers patients.<br>
+          Tu refais des calculs à la main.<br>
+          <span class="highlight">Et tu sais que ça ne peut plus durer.</span>
+        </h1>
+        <p class="hero-sales__subtitle">
+          Chaque jour, des informations vitales disparaissent parce qu'elles n'existent que sur papier. Chaque semaine, tu passes des heures sur des tâches qu'un système numérique ferait en 5 minutes. Il est temps de passer au 100% digital.
+        </p>
+        <a href="#cta-final" class="btn btn--cta btn--large">Je veux numériser ma structure maintenant</a>
+      </div>
+    </div>
+
+    <div class="ecg-separator ecg-separator--hero">
+      <svg viewBox="0 0 1200 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,30 L300,30 L320,10 L340,50 L360,20 L380,40 L400,30 L700,30 L720,5 L740,55 L760,30 L1000,30 L1020,15 L1040,45 L1060,30 L1200,30"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 2. QUESTIONS OUI -->
+  <section class="questions-oui">
+    <div class="container">
+      <div class="questions-oui__content" data-aos="fade-up">
+        <h2>Reconnaissez-vous votre quotidien ?</h2>
+        
+        <div class="question-item" data-aos="fade-right" data-aos-delay="0">
+          <span class="question-check">✓</span>
+          <p>Un patient revient après 6 mois... et vous ne retrouvez plus son dossier ? Il est quelque part dans une pile de cahiers, mais vous ne savez plus où ?</p>
+        </div>
+
+        <div class="question-item" data-aos="fade-right" data-aos-delay="100">
+          <span class="question-check">✓</span>
+          <p>À la fin du mois, vous passez 2 jours entiers à calculer vos statistiques, vos recettes, vos dépenses... à la calculatrice et sur des cahiers griffonnés ?</p>
+        </div>
+
+        <div class="question-item" data-aos="fade-right" data-aos-delay="200">
+          <span class="question-check">✓</span>
+          <p>Vous avez déjà prescrit un médicament... pour découvrir après qu'il n'était plus en stock depuis 3 jours, mais personne ne vous l'avait dit ?</p>
+        </div>
+
+        <div class="question-item" data-aos="fade-right" data-aos-delay="300">
+          <span class="question-check">✓</span>
+          <p>Un patient vous demande son historique médical... et vous ne pouvez pas lui donner parce que tout est dispersé dans plusieurs cahiers de consultations ?</p>
+        </div>
+
+        <div class="question-item" data-aos="fade-right" data-aos-delay="400">
+          <span class="question-check">✓</span>
+          <p>Vous voulez savoir combien vous avez gagné ce mois-ci... mais il faudrait recompter toutes les factures une par une ?</p>
+        </div>
+
+        <p class="questions-oui__conclusion" data-aos="fade-up">
+          <strong>Si vous avez dit oui à au moins une de ces situations, votre structure a besoin de SOLUTIONS.</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. AGITATION DOULEUR -->
+  <section class="douleur section--light">
+    <div class="container">
+      <div class="douleur__content" data-aos="fade-up">
+        <h2>Voici ce qui se passe vraiment dans votre structure</h2>
+        
+        <p class="douleur__intro">
+          Pendant que vous continuez à gérer sur papier, <strong>chaque jour vous fait perdre du temps, de l'argent et de la crédibilité.</strong>
+        </p>
+
+        <div class="pain-list" data-aos="fade-up">
+          <div class="pain-item">
+            <div class="pain-icon">⏰</div>
+            <h3>Vous perdez des heures chaque semaine</h3>
+            <p>
+              Rechercher un dossier. Recopier des informations. Calculer des statistiques à la main. Vérifier les stocks. Tout ça prend un temps fou. <strong>Un temps que vous pourriez consacrer à soigner plus de patients.</strong>
+            </p>
+          </div>
+
+          <div class="pain-item">
+            <div class="pain-icon">💸</div>
+            <h3>Vous perdez de l'argent sans le savoir</h3>
+            <p>
+              Des actes non facturés parce que vous avez oublié de les noter. Des médicaments périmés que vous découvrez trop tard. Des dépenses que vous ne tracez pas. <strong>Sans système, vous ne pouvez pas optimiser vos finances.</strong>
+            </p>
+          </div>
+
+          <div class="pain-item">
+            <div class="pain-icon">⚠️</div>
+            <h3>Vous risquez des erreurs médicales</h3>
+            <p>
+              Un patient allergique... mais l'information est notée sur un cahier que l'infirmier de garde n'a pas consulté. Une contre-indication... mais vous ne retrouvez plus l'historique. <strong>Sur papier, les informations vitales peuvent être manquées.</strong>
+            </p>
+          </div>
+
+          <div class="pain-item">
+            <div class="pain-icon">😓</div>
+            <h3>Votre personnel est épuisé</h3>
+            <p>
+              Ils passent plus de temps à chercher des informations qu'à s'occuper des patients. Ils sont frustrés. Démotivés. <strong>Et certains finissent par partir vers des structures plus modernes.</strong>
+            </p>
+          </div>
+        </div>
+
+        <p class="douleur__punch" data-aos="zoom-in">
+          <strong>Le papier vous coûte plus cher que vous ne le pensez.</strong><br>
+          Pas seulement en argent. En temps. En qualité de soins. En réputation.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. FAUSSES SOLUTIONS -->
+  <section class="fausses-solutions">
+    <div class="container">
+      <div class="fausses-solutions__content" data-aos="fade-up">
+        <h2>Pourquoi les autres solutions ont échoué</h2>
+
+        <div class="fausse-solution" data-aos="fade-up" data-aos-delay="0">
+          <h3>❌ "On va créer des fichiers Excel pour tout gérer"</h3>
+          <p>
+            Résultat : Vous avez 15 fichiers Excel différents. Personne ne sait lequel est le bon. Les données ne se synchronisent pas. Vous passez votre temps à chercher l'information dans quel fichier. <strong>Excel n'est pas conçu pour gérer une structure de santé complète.</strong>
+          </p>
+        </div>
+
+        <div class="fausse-solution" data-aos="fade-up" data-aos-delay="100">
+          <h3>❌ "On va acheter un logiciel médical tout fait"</h3>
+          <p>
+            Résultat : Le logiciel coûte une fortune. Il est conçu pour l'Europe, pas pour l'Afrique. Il ne correspond pas à votre réalité. Personne dans votre équipe ne sait vraiment l'utiliser. Il finit abandonné après 2 mois. <strong>Les logiciels génériques ne comprennent pas le contexte africain.</strong>
+          </p>
+        </div>
+
+        <div class="fausse-solution" data-aos="fade-up" data-aos-delay="200">
+          <h3>❌ "On va embaucher un développeur pour créer notre propre système"</h3>
+          <p>
+            Résultat : Le développeur ne connaît rien à la santé. Il crée quelque chose qui ne correspond pas à vos besoins réels. Ça prend 6 mois. Ça coûte 3 fois le budget prévu. Et au final, ça ne fonctionne pas comme vous voulez. <strong>Un développeur générique ne peut pas créer un système médical efficace.</strong>
+          </p>
+        </div>
+
+        <p class="fausses-solutions__conclusion" data-aos="fade-up">
+          Ce dont vous avez besoin, c'est d'un <strong>système conçu POUR les structures de santé africaines, PAR des professionnels de santé qui maîtrisent aussi la tech.</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. LA SOLUTION — MEDILAB TECH SOLUTIONS -->
+  <section class="solution">
+    <div class="container">
+      <div class="solution__header text-center" data-aos="fade-up">
+        <h2>Comment MEDILAB TECH SOLUTIONS transforme votre structure</h2>
+        <p class="solution__subtitle">
+          Nous numérisons votre structure de A à Z. Formation du personnel incluse. Support continu inclus. Vous passez du papier au 100% digital en quelques semaines.
+        </p>
+      </div>
+
+      <div class="solution__modules">
+        
+        <div class="module-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="module-card__number">01</div>
+          <div class="module-card__icon">📋</div>
+          <h3>Dossier patient numérique complet</h3>
+          <p>
+            <strong>Création instantanée :</strong> Un nouveau patient ? Son dossier est créé en 2 minutes avec toutes les informations essentielles.<br>
+            <strong>Historique complet :</strong> Toutes les consultations, tous les traitements, toutes les analyses — accessibles en 1 clic.<br>
+            <strong>Recherche ultra-rapide :</strong> Retrouvez n'importe quel patient en tapant son nom. Plus besoin de fouiller dans des piles de cahiers.
+          </p>
+        </div>
+
+        <div class="module-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="module-card__number">02</div>
+          <div class="module-card__icon">🩺</div>
+          <h3>Gestion des consultations et actes médicaux</h3>
+          <p>
+            <strong>Agenda numérique :</strong> Tous vos rendez-vous organisés. Rappels automatiques. Fini les doubles réservations.<br>
+            <strong>Suivi des actes :</strong> Chaque acte médical enregistré automatiquement. Plus rien n'est oublié. Plus rien n'est perdu.<br>
+            <strong>Facturation automatique :</strong> L'acte est fait ? La facture est générée instantanément.
+          </p>
+        </div>
+
+        <div class="module-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="module-card__number">03</div>
+          <div class="module-card__icon">💊</div>
+          <h3>Gestion intelligente des médicaments</h3>
+          <p>
+            <strong>Stock en temps réel :</strong> Vous savez exactement combien de médicaments il vous reste. Alertes automatiques quand un produit arrive à rupture.<br>
+            <strong>Prescriptions sécurisées :</strong> Le système vérifie les interactions médicamenteuses, les allergies, les contre-indications.<br>
+            <strong>Suivi des péremptions :</strong> Plus jamais de médicament périmé qui traîne dans votre pharmacie.
+          </p>
+        </div>
+
+        <div class="module-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="module-card__number">04</div>
+          <div class="module-card__icon">💰</div>
+          <h3>Gestion financière automatisée</h3>
+          <p>
+            <strong>Facturation instantanée :</strong> Chaque consultation, chaque acte génère une facture professionnelle automatiquement.<br>
+            <strong>Suivi des recettes et dépenses :</strong> Vous savez en temps réel combien vous gagnez, combien vous dépensez.<br>
+            <strong>Rapports mensuels automatiques :</strong> Plus besoin de passer 2 jours à calculer. Le système génère tout en 1 clic.
+          </p>
+        </div>
+
+        <div class="module-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="module-card__number">05</div>
+          <div class="module-card__icon">📊</div>
+          <h3>Rapports et statistiques automatisés</h3>
+          <p>
+            Nombre de consultations. Pathologies les plus fréquentes. Taux d'occupation. Revenus par service. Performance du personnel. <strong>Tout est calculé automatiquement. Vous prenez des décisions basées sur des données réelles.</strong>
+          </p>
+        </div>
+
+        <div class="module-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="module-card__number">06</div>
+          <div class="module-card__icon">👥</div>
+          <h3>Formation complète de votre personnel</h3>
+          <p>
+            On ne vous livre pas juste un système. <strong>On forme chaque membre de votre équipe à l'utiliser.</strong> Médecins, infirmiers, secrétaires, pharmaciens — tout le monde maîtrise l'outil avant qu'on parte.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. BÉNÉFICES -->
+  <section class="benefices section--light">
+    <div class="container">
+      <div class="benefices__header text-center" data-aos="fade-up">
+        <h2>Ce qui change concrètement dans votre structure</h2>
+      </div>
+
+      <div class="grid grid--2">
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="0">
+          <span class="benefice-check">✓</span>
+          <p>Vous retrouvez n'importe quel dossier patient en 5 secondes... <strong>au lieu de chercher pendant 20 minutes dans des piles de cahiers</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="100">
+          <span class="benefice-check">✓</span>
+          <p>Vos rapports mensuels sont générés en 1 clic... <strong>au lieu de passer 2 jours à tout calculer à la main</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="200">
+          <span class="benefice-check">✓</span>
+          <p>Vous savez exactement combien vous gagnez chaque jour... <strong>et vous optimisez vos finances pour la première fois</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="300">
+          <span class="benefice-check">✓</span>
+          <p>Plus aucun médicament en rupture surprise... <strong>parce que le système vous alerte automatiquement avant</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="400">
+          <span class="benefice-check">✓</span>
+          <p>Votre personnel gagne 3 heures par jour... <strong>et peut enfin se concentrer sur les patients au lieu de la paperasse</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="500">
+          <span class="benefice-check">✓</span>
+          <p>Votre structure a une image moderne et professionnelle... <strong>et attire des patients qui cherchent la qualité</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. TÉMOIGNAGE / PREUVE -->
+  <section class="story-proof section--dark">
+    <div class="container">
+      <div class="story-proof__content text-center" data-aos="fade-up">
+        <h2>Nous savons exactement ce dont vous avez besoin</h2>
+        <p style="font-size: 1.125rem; line-height: 1.8; color: var(--white-tech); max-width: 800px; margin: 0 auto var(--spacing-lg);">
+          Parce que nous sommes infirmiers. Nous avons travaillé dans des structures de santé africaines. Nous avons vécu la frustration du papier. Nous avons vu des informations vitales se perdre. <strong>Nous ne créons pas un système depuis un bureau climatisé à Paris. Nous créons depuis le terrain. Depuis Bamako. Depuis la réalité africaine.</strong>
+        </p>
+        <p style="font-size: 1.25rem; color: var(--green-med); font-weight: 600; max-width: 800px; margin: 0 auto;">
+          Notre système est conçu PAR des soignants africains, POUR des structures de santé africaines.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. MARKETING NÉGATIF -->
+  <section class="negative-marketing">
+    <div class="container">
+      <div class="negative-marketing__content" data-aos="fade-up">
+        <h2>Ce service n'est PAS fait pour vous si...</h2>
+
+        <div class="negative-item" data-aos="fade-right" data-aos-delay="0">
+          <span class="negative-icon">❌</span>
+          <p>Vous pensez que le papier "ça a toujours marché et ça marchera toujours". <strong>Alors continuez. Mais ne vous plaignez pas quand vos concurrents numériques vous dépasseront.</strong></p>
+        </div>
+
+        <div class="negative-item" data-aos="fade-right" data-aos-delay="100">
+          <span class="negative-icon">❌</span>
+          <p>Vous n'êtes pas prêt(e) à former votre personnel pendant 2 semaines. <strong>La numérisation demande un effort d'adaptation. Si vous n'êtes pas prêt(e), ça ne marchera pas.</strong></p>
+        </div>
+
+        <div class="negative-item" data-aos="fade-right" data-aos-delay="200">
+          <span class="negative-icon">❌</span>
+          <p>Vous cherchez une solution gratuite faite avec Excel et de la bonne volonté. <strong>Un système professionnel a un coût. Un investissement rentable, mais un coût quand même.</strong></p>
+        </div>
+
+        <p class="negative-marketing__but" data-aos="fade-up">
+          <strong>Par contre, si vous êtes prêt(e) à investir dans la modernisation de votre structure...</strong><br>
+          Alors SOLUTIONS va transformer votre quotidien.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. OBJECTIONS -->
+  <section class="objections section--light">
+    <div class="container">
+      <div class="objections__header text-center" data-aos="fade-up">
+        <h2>Vos questions — Nos réponses</h2>
+      </div>
+
+      <div class="accordion">
+        
+        <div class="accordion__item">
+          <div class="accordion__header">
+            <h3>"Combien ça coûte ?"</h3>
+            <span class="accordion__icon">+</span>
+          </div>
+          <div class="accordion__content">
+            <p>
+              Le prix dépend de la taille de votre structure et de vos besoins spécifiques. Mais voici la vraie question : <strong>combien vous coûte le système papier actuel ?</strong> Heures perdues. Dossiers perdus. Erreurs. Revenus non optimisés. La plupart de nos clients rentabilisent l'investissement en moins de 6 mois. Contactez-nous pour un devis personnalisé gratuit.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <div class="accordion__header">
+            <h3>"Mon personnel ne saura jamais utiliser un système numérique..."</h3>
+            <span class="accordion__icon">+</span>
+          </div>
+          <div class="accordion__content">
+            <p>
+              On a formé des infirmiers de 55 ans qui n'avaient jamais touché un ordinateur. <strong>Avec la bonne formation, tout le monde peut apprendre.</strong> On ne vous livre pas le système et on disparaît. On forme chaque membre de votre équipe jusqu'à ce qu'il soit autonome. Et on reste disponibles après pour le support.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <div class="accordion__header">
+            <h3>"Combien de temps ça prend pour tout installer ?"</h3>
+            <span class="accordion__icon">+</span>
+          </div>
+          <div class="accordion__content">
+            <p>
+              Entre 2 et 4 semaines selon la taille de votre structure. <strong>Ça inclut l'installation, la migration de vos données existantes, et la formation complète de votre personnel.</strong> Oui, c'est un investissement en temps. Mais après, vous gagnez ce temps chaque semaine pour le reste de la vie de votre structure.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <div class="accordion__header">
+            <h3>"Et si ça tombe en panne ?"</h3>
+            <span class="accordion__icon">+</span>
+          </div>
+          <div class="accordion__content">
+            <p>
+              <strong>Support technique inclus dans tous nos contrats.</strong> Si un problème survient, on intervient. Et vos données sont sauvegardées automatiquement chaque jour. Vous ne perdrez jamais rien. Contrairement aux cahiers qui peuvent brûler, être perdus, ou devenir illisibles.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. GARANTIE -->
+  <section class="garantie section--dark">
+    <div class="container text-center">
+      <div class="garantie__content" data-aos="fade-up">
+        <div class="garantie__badge">🛡️</div>
+        <h2>Notre garantie transformation</h2>
+        <p class="garantie__text">
+          Si après 1 mois d'utilisation, vous ne constatez aucune amélioration dans votre gestion quotidienne, <strong>on reprend tout le paramétrage gratuitement jusqu'à ce que ça corresponde parfaitement à vos besoins.</strong>
+        </p>
+        <p class="garantie__subtext">
+          Pourquoi on peut se permettre ça ? Parce qu'on a déjà numérisé des dizaines de structures. On sait que notre système fonctionne. <strong>Vous n'avez aucun risque.</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. CTA FINAL -->
+  <section id="cta-final" class="cta-final-sales">
+    <div class="container text-center">
+      <div data-aos="fade-up">
+        <h2>Prêt(e) à passer au 100% numérique ?</h2>
+        <p class="cta-final-sales__text">
+          Dans 3 mois, votre structure sera soit complètement numérisée, efficace, moderne...<br>
+          <strong>Soit toujours en train de chercher des dossiers dans des piles de cahiers.</strong>
+        </p>
+        <div class="cta-final-sales__buttons">
+          <a href="https://wa.me/22370735295" class="btn btn--cta btn--large" target="_blank">
+            Oui, je veux numériser ma structure maintenant
+          </a>
+          <p class="cta-final-sales__note">
+            💬 Devis gratuit et personnalisé sur WhatsApp<br>
+            📱 +223 70 73 52 95
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__ecg">
+      <svg viewBox="0 0 1200 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,30 L300,30 L320,10 L340,50 L360,20 L380,40 L400,30 L700,30 L720,5 L740,55 L760,30 L1000,30 L1020,15 L1040,45 L1060,30 L1200,30"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__column">
+          <img src="assets/images/logo.png" alt="MEDILAB TECH" style="height: 50px; margin-bottom: 1rem;">
+          <p>La technologie au service de la santé</p>
+          <p><strong>Bamako, Mali — Afrique de l'Ouest</strong></p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"><span>📘</span></a>
+            <a href="#" aria-label="LinkedIn"><span>💼</span></a>
+            <a href="#" aria-label="Twitter"><span>🐦</span></a>
+            <a href="https://wa.me/22370735295" target="_blank" aria-label="WhatsApp"><span>💬</span></a>
+          </div>
+        </div>
+
+        <div class="footer__column">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="a-propos.html">À Propos</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="academy.html">ACADEMY</a></li>
+            <li><a href="solutions.html">SOLUTIONS</a></li>
+            <li><a href="data.html">DATA</a></li>
+            <li><a href="community.html">COMMUNITY</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4>Contact</h4>
+          <ul>
+            <li>📧 <a href="mailto:medilabtech223@gmail.com">medilabtech223@gmail.com</a></li>
+            <li>📱 <a href="https://wa.me/22370735295" target="_blank">+223 70 73 52 95</a></li>
+            <li>📍 N'Tomikirobougou, Bamako, Mali</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 MEDILAB TECH — La technologie au service de la santé — Bamako, Mali</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOTTANT -->
+  <a href="https://wa.me/22370735295" class="whatsapp-float" target="_blank" aria-label="Contacter sur WhatsApp">
+    <span>💬</span>
+  </a>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+/*
+╔══════════════════════════════════════════════════════════════════════╗
+║                    MEDILAB TECH — PAGE CONTACT                      ║
+║           Contact Cards, Carte, FAQ, Accordéon                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+*/
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   HERO CONTACT
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.hero-contact {
+  padding: 120px 0 80px;
+  position: relative;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-contact__content h1 {
+  font-size: var(--text-hero);
+  color: var(--white-tech);
+  margin-bottom: var(--spacing-md);
+}
+
+.hero-contact__subtitle {
+  font-size: 1.25rem;
+  color: var(--white-tech);
+  opacity: 0.95;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .hero-contact {
+    padding: 100px 0 60px;
+    min-height: 40vh;
+  }
+
+  .hero-contact__content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-contact__subtitle {
+    font-size: 1rem;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   MÉTHODES DE CONTACT
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.contact-methods {
+  background: var(--white-tech);
+  padding: var(--spacing-xl) 0;
+}
+
+.contact-card {
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-card);
+  border: 2px solid transparent;
+  transition: var(--transition-smooth);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.contact-card:hover {
+  border-color: var(--green-med);
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+
+.contact-card--highlight {
+  border: 2px solid var(--green-med);
+  background: linear-gradient(135deg, rgba(0, 200, 150, 0.05) 0%, rgba(0, 212, 255, 0.05) 100%);
+}
+
+.contact-card__icon {
+  font-size: 4rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.contact-card h3 {
+  font-size: 1.5rem;
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-sm);
+}
+
+.contact-card p {
+  color: var(--steel-gray);
+  line-height: 1.7;
+  flex-grow: 1;
+}
+
+.contact-card__note {
+  font-size: 0.9rem;
+  color: var(--steel-gray);
+  background: var(--white-tech);
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  margin-top: var(--spacing-sm);
+}
+
+.contact-card__number {
+  font-family: var(--font-data);
+  font-size: 1rem;
+  color: var(--blue-tech);
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+.contact-card__info {
+  text-align: left;
+  background: var(--white-tech);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+}
+
+.contact-card__info p {
+  margin-bottom: var(--spacing-sm);
+  font-size: 0.95rem;
+}
+
+.contact-card__info strong {
+  color: var(--blue-tech);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.contact-card__info a {
+  color: var(--green-med);
+  font-weight: 500;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   CARTE
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.map-section {
+  padding: var(--spacing-xl) 0;
+  background: #FFFFFF;
+}
+
+.map-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.map-container iframe {
+  display: block;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   FAQ ACCORDÉON
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.faq-contact {
+  padding: var(--spacing-xl) 0;
+}
+
+.accordion {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.accordion__item {
+  background: #FFFFFF;
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-md);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  transition: var(--transition-smooth);
+}
+
+.accordion__item:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.accordion__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md);
+  cursor: pointer;
+  background: var(--white-tech);
+  transition: var(--transition-fast);
+}
+
+.accordion__header:hover {
+  background: rgba(0, 200, 150, 0.05);
+}
+
+.accordion__header h3 {
+  font-size: 1.125rem;
+  color: var(--blue-tech);
+  margin: 0;
+  flex-grow: 1;
+}
+
+.accordion__icon {
+  font-size: 1.5rem;
+  color: var(--green-med);
+  font-weight: 300;
+  transition: var(--transition-fast);
+  flex-shrink: 0;
+  margin-left: var(--spacing-sm);
+}
+
+.accordion__item.active .accordion__icon {
+  transform: rotate(45deg);
+}
+
+.accordion__content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.accordion__content p {
+  padding: 0 var(--spacing-md) var(--spacing-md);
+  color: var(--steel-gray);
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   CTA CONTACT
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.cta-contact {
+  padding: var(--spacing-xl) 0;
+}
+
+.cta-contact h2 {
+  font-size: var(--text-h2);
+  color: var(--white-tech);
+  margin-bottom: var(--spacing-md);
+}
+
+.cta-contact__text {
+  font-size: 1.125rem;
+  color: var(--white-tech);
+  opacity: 0.95;
+  max-width: 700px;
+  margin: 0 auto var(--spacing-lg);
+  line-height: 1.7;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   FIN DU FICHIER CONTACT.CSS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */

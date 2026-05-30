@@ -1,0 +1,346 @@
+/*
+╔══════════════════════════════════════════════════════════════════════╗
+║                    MEDILAB TECH — PAGE ACCUEIL                      ║
+║                 Hero, Stats, Services, Vision, CTA                  ║
+╚══════════════════════════════════════════════════════════════════════╝
+*/
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   HERO
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding-top: 80px;
+}
+
+#particles-js {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.hero__container {
+  position: relative;
+  z-index: 2;
+}
+
+.hero__content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero__title {
+  font-size: var(--text-hero);
+  font-weight: 900;
+  color: var(--white-tech);
+  margin-bottom: var(--spacing-md);
+  line-height: 1.1;
+}
+
+.hero__title .highlight {
+  background: var(--gradient-green);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero__subtitle {
+  font-size: 1.25rem;
+  color: var(--white-tech);
+  opacity: 0.95;
+  margin-bottom: var(--spacing-lg);
+  line-height: 1.7;
+}
+
+.hero__cta-group {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 90vh;
+    padding-top: 60px;
+  }
+
+  .hero__title {
+    font-size: 2rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1rem;
+  }
+
+  .hero__cta-group {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   STATS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.stats {
+  background: #FFFFFF;
+  padding: var(--spacing-xl) 0;
+}
+
+.stat-card {
+  text-align: center;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-lg);
+  background: var(--white-tech);
+  border: 2px solid transparent;
+  transition: var(--transition-smooth);
+}
+
+.stat-card:hover {
+  border-color: var(--green-med);
+  transform: translateY(-5px);
+}
+
+.stat-card__number {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: var(--blue-tech);
+  display: inline-block;
+}
+
+.stat-card__suffix {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--green-med);
+  display: inline-block;
+  margin-left: 4px;
+}
+
+.stat-card__label {
+  font-size: 1rem;
+  color: var(--steel-gray);
+  margin-top: var(--spacing-xs);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .stat-card__number {
+    font-size: 2.5rem;
+  }
+
+  .stat-card__suffix {
+    font-size: 1.8rem;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   SERVICES
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.services {
+  padding: var(--spacing-xl) 0;
+}
+
+.section-header {
+  margin-bottom: var(--spacing-lg);
+}
+
+.section-header h2 {
+  font-size: var(--text-h2);
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-sm);
+}
+
+.section-subtitle {
+  font-size: 1.125rem;
+  color: var(--steel-gray);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.service-card {
+  position: relative;
+}
+
+.service-card .card__icon {
+  font-size: 4rem;
+}
+
+@media (max-width: 480px) {
+  .service-card .card__icon {
+    font-size: 3rem;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   À PROPOS PREVIEW
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.about-preview {
+  background: var(--white-tech);
+  padding: var(--spacing-xl) 0;
+}
+
+.about-preview__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-lg);
+  align-items: center;
+}
+
+@media (min-width: 1025px) {
+  .about-preview__grid {
+    grid-template-columns: 1.2fr 1fr;
+  }
+}
+
+.about-preview__content h2 {
+  font-size: var(--text-h2);
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-md);
+}
+
+.about-preview__content p {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: var(--steel-gray);
+  margin-bottom: var(--spacing-sm);
+}
+
+.about-preview__content strong {
+  color: var(--blue-tech);
+  font-weight: 600;
+}
+
+.highlight-text {
+  background: var(--gradient-green);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  color: var(--blue-tech);
+  font-weight: 600;
+  font-size: 1.125rem;
+  margin: var(--spacing-md) 0;
+}
+
+.about-preview__image {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.about-preview__badge {
+  background: #FFFFFF;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+}
+
+.about-preview__badge p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.about-preview__badge strong {
+  color: var(--blue-tech);
+  font-size: 1.25rem;
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   VISION
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.vision {
+  padding: var(--spacing-xl) 0;
+  position: relative;
+}
+
+.vision .section-header h2,
+.vision .section-header .section-subtitle {
+  color: var(--white-tech);
+}
+
+.vision-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 200, 150, 0.3);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-md);
+  text-align: center;
+  transition: var(--transition-smooth);
+}
+
+.vision-card:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: var(--green-med);
+  transform: translateY(-8px);
+}
+
+.vision-card__icon {
+  font-size: 3.5rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.vision-card h3 {
+  color: var(--green-med);
+  font-size: 1.5rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.vision-card p {
+  color: var(--white-tech);
+  opacity: 0.9;
+  line-height: 1.7;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   CTA FINAL
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.cta-final {
+  background: #FFFFFF;
+  padding: var(--spacing-xl) 0;
+}
+
+.cta-final h2 {
+  font-size: var(--text-h2);
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-md);
+}
+
+.cta-final__text {
+  font-size: 1.125rem;
+  color: var(--steel-gray);
+  max-width: 700px;
+  margin: 0 auto var(--spacing-lg);
+  line-height: 1.7;
+}
+
+.cta-final__buttons {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .cta-final__buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   FIN DU FICHIER HOME.CSS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */

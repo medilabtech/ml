@@ -1,0 +1,277 @@
+/*
+╔══════════════════════════════════════════════════════════════════════╗
+║                    MEDILAB TECH — PAGE À PROPOS                     ║
+║              Histoire, Fondateurs, Valeurs, Vision                  ║
+╚══════════════════════════════════════════════════════════════════════╝
+*/
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   HERO À PROPOS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.hero-about {
+  padding: 120px 0 80px;
+  position: relative;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-about__content h1 {
+  font-size: var(--text-hero);
+  color: var(--white-tech);
+  margin-bottom: var(--spacing-md);
+}
+
+.hero-about__subtitle {
+  font-size: 1.25rem;
+  color: var(--white-tech);
+  opacity: 0.95;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .hero-about {
+    padding: 100px 0 60px;
+    min-height: 40vh;
+  }
+
+  .hero-about__content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-about__subtitle {
+    font-size: 1rem;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   SECTIONS HISTOIRE (ACTES)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.story-section {
+  padding: var(--spacing-xl) 0;
+}
+
+.story-block {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.story-block__title {
+  font-size: var(--text-h2);
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-lg);
+  text-align: center;
+  position: relative;
+  padding-bottom: var(--spacing-md);
+}
+
+.story-block__title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: var(--gradient-green);
+  border-radius: 2px;
+}
+
+.section--dark .story-block__title {
+  color: var(--white-tech);
+}
+
+.story-block__content {
+  font-size: 1.125rem;
+  line-height: 1.9;
+  color: var(--steel-gray);
+}
+
+.section--dark .story-block__content {
+  color: var(--white-tech);
+}
+
+.story-block__content p {
+  margin-bottom: var(--spacing-md);
+}
+
+.story-block__content strong {
+  color: var(--blue-tech);
+  font-weight: 600;
+}
+
+.section--dark .story-block__content strong {
+  color: var(--green-med);
+}
+
+.story-block__content em {
+  font-style: italic;
+  color: var(--green-med);
+}
+
+.story-list {
+  list-style: none;
+  margin: var(--spacing-md) 0;
+  padding: 0;
+}
+
+.story-list li {
+  padding-left: 32px;
+  position: relative;
+  margin-bottom: var(--spacing-sm);
+  line-height: 1.8;
+}
+
+.story-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--green-med);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.emphasis-text {
+  background: var(--gradient-green);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  color: var(--blue-tech);
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-align: center;
+  margin: var(--spacing-lg) 0;
+  line-height: 1.6;
+}
+
+.section--dark .emphasis-text {
+  background: rgba(0, 200, 150, 0.15);
+  color: var(--green-med);
+  border: 2px solid var(--green-med);
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   FONDATEURS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.founders {
+  background: var(--white-tech);
+  padding: var(--spacing-xl) 0;
+}
+
+.founder-card {
+  text-align: center;
+  padding: var(--spacing-md);
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-smooth);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.founder-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+
+.founder-card h3 {
+  font-size: 1.5rem;
+  color: var(--blue-tech);
+  margin-top: var(--spacing-md);
+  margin-bottom: var(--spacing-xs);
+}
+
+.founder-card__role {
+  color: var(--green-med);
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.founder-card__bio {
+  color: var(--steel-gray);
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   VALEURS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.values {
+  padding: var(--spacing-xl) 0;
+}
+
+.value-card {
+  text-align: center;
+  padding: var(--spacing-md);
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  border: 2px solid transparent;
+  transition: var(--transition-smooth);
+}
+
+.value-card:hover {
+  border-color: var(--green-med);
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-card);
+}
+
+.value-card__icon {
+  font-size: 3.5rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.value-card h3 {
+  font-size: 1.375rem;
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-sm);
+}
+
+.value-card p {
+  color: var(--steel-gray);
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   CTA À PROPOS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.cta-about {
+  padding: var(--spacing-xl) 0;
+}
+
+.cta-about h2 {
+  font-size: var(--text-h2);
+  color: var(--white-tech);
+  margin-bottom: var(--spacing-md);
+}
+
+.cta-about__text {
+  font-size: 1.125rem;
+  color: var(--white-tech);
+  opacity: 0.95;
+  max-width: 700px;
+  margin: 0 auto var(--spacing-lg);
+  line-height: 1.7;
+}
+
+.cta-about__buttons {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .cta-about__buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   FIN DU FICHIER ABOUT.CSS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */

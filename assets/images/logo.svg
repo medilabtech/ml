@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" width="220" height="56">
+  <defs>
+    <linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00C896"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
+    </linearGradient>
+  </defs>
+  <text x="4" y="36" font-family="Montserrat,Arial,sans-serif" font-size="22"
+        font-weight="900" fill="url(#lg)" letter-spacing="1">MEDILAB</text>
+  <text x="138" y="36" font-family="Montserrat,Arial,sans-serif" font-size="22"
+        font-weight="300" fill="#F4F7FC" letter-spacing="2">TECH</text>
+  <line x1="4" y1="42" x2="216" y2="42" stroke="url(#lg)" stroke-width="1.5" opacity="0.4"/>
+  <text x="4" y="54" font-family="Inter,Arial,sans-serif" font-size="8"
+        font-weight="400" fill="#00C896" letter-spacing="2" opacity="0.8">LA TECHNOLOGIE AU SERVICE DE LA SANTE</text>
+</svg>

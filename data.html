@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DATA — Analyse de données de santé et intelligence artificielle médicale au Mali. Transformez vos chiffres en décisions stratégiques.">
+  <meta name="keywords" content="data santé Mali, IA médicale Afrique, analyse données santé, épidémiologie">
+  <meta name="author" content="MEDILAB TECH">
+  
+  <title>DATA — Analyse de Données de Santé et IA Médicale | MEDILAB TECH</title>
+  
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/data.css">
+  
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader">
+    <img src="assets/images/logo.png" alt="MEDILAB TECH Logo" class="loader__logo">
+    <div class="loader__ecg">
+      <svg viewBox="0 0 1200 80" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 L200,40 L220,20 L240,60 L260,30 L280,50 L300,40 L500,40 L520,10 L540,70 L560,40 L800,40 L820,25 L840,55 L860,40 L1200,40"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar__container">
+      <a href="index.html" class="navbar__logo">
+        <img src="assets/images/logo.png" alt="MEDILAB TECH">
+      </a>
+
+      <ul class="navbar__menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="a-propos.html">À Propos</a></li>
+        <li class="dropdown">
+          <a href="services.html">Services</a>
+          <ul class="dropdown-menu">
+            <li><a href="academy.html">ACADEMY</a></li>
+            <li><a href="solutions.html">SOLUTIONS</a></li>
+            <li><a href="data.html" class="active">DATA</a></li>
+            <li><a href="community.html">COMMUNITY</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="navbar__actions">
+        <a href="https://wa.me/22370735295" class="btn btn--primary navbar__cta" target="_blank">Rejoindre</a>
+        <button class="navbar__hamburger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. HERO — HOOK -->
+  <section class="hero-sales section--dark">
+    <div class="container">
+      <div class="hero-sales__content text-center" data-aos="fade-up">
+        <div class="hero-sales__badge">DATA</div>
+        <h1>
+          Vous avez des milliers de données.<br>
+          Mais vous ne savez pas ce qu'elles disent.<br>
+          <span class="highlight">Et ça vous fait perdre des opportunités.</span>
+        </h1>
+        <p class="hero-sales__subtitle">
+          Vos données de santé racontent une histoire. Elles révèlent des tendances. Elles prédisent des épidémies. Elles optimisent vos ressources. Mais tant qu'elles restent des chiffres bruts dans des tableaux, elles ne servent à rien.
+        </p>
+        <a href="#cta-final" class="btn btn--cta btn--large">Je veux exploiter mes données maintenant</a>
+      </div>
+    </div>
+
+    <div class="ecg-separator ecg-separator--hero">
+      <svg viewBox="0 0 1200 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,30 L300,30 L320,10 L340,50 L360,20 L380,40 L400,30 L700,30 L720,5 L740,55 L760,30 L1000,30 L1020,15 L1040,45 L1060,30 L1200,30"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 2. QUESTIONS OUI -->
+  <section class="questions-oui">
+    <div class="container">
+      <div class="questions-oui__content" data-aos="fade-up">
+        <h2>Est-ce que ces situations vous parlent ?</h2>
+        
+        <div class="question-item" data-aos="fade-right" data-aos-delay="0">
+          <span class="question-check">✓</span>
+          <p>Vous avez des années de données médicales stockées... mais vous ne savez pas comment les analyser pour en tirer des insights utiles ?</p>
+        </div>
+
+        <div class="question-item" data-aos="fade-right" data-aos-delay="100">
+          <span class="question-check">✓</span>
+          <p>Vous voulez comprendre quelles pathologies dominent dans votre région... mais vous n'avez pas les outils pour croiser et visualiser ces informations ?</p>
+        </div>
+
+        <div class="question-item" data-aos="fade-right" data-aos-delay="200">
+          <span class="question-check">✓</span>
+          <p>On vous demande des rapports statistiques détaillés (ministère, ONG, bailleurs)... et vous passez des jours à tout calculer manuellement ?</p>
+        </div>
+
+        <div class="question-item" data-aos="fade-right" data-aos-delay="300">
+          <span class="question-check">✓</span>
+          <p>Vous avez l'intuition que certaines tendances émergent... mais vous ne pouvez pas les prouver avec des données solides ?</p>
+        </div>
+
+        <div class="question-item" data-aos="fade-right" data-aos-delay="400">
+          <span class="question-check">✓</span>
+          <p>Vous voulez optimiser vos ressources (personnel, médicaments, équipements)... mais vous prenez des décisions au feeling plutôt qu'avec des données précises ?</p>
+        </div>
+
+        <p class="questions-oui__conclusion" data-aos="fade-up">
+          <strong>Si vous avez dit oui à au moins une question, DATA va transformer votre manière de piloter.</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. AGITATION DOULEUR -->
+  <section class="douleur section--light">
+    <div class="container">
+      <div class="douleur__content" data-aos="fade-up">
+        <h2>Ce qui se passe quand vous ne maîtrisez pas vos données</h2>
+        
+        <p class="douleur__intro">
+          Vos concurrents utilisent déjà l'analyse de données et l'IA. <strong>Pendant que vous pilotez à l'intuition, eux pilotent avec des certitudes.</strong>
+        </p>
+
+        <div class="pain-list" data-aos="fade-up">
+          <div class="pain-item">
+            <div class="pain-icon">🎯</div>
+            <h3>Vous prenez des décisions sans savoir si elles sont bonnes</h3>
+            <p>
+              Embaucher un nouveau médecin ? Acheter un nouvel équipement ? Commander plus de médicaments ? <strong>Vous décidez au feeling. Pas avec des preuves.</strong> Résultat : vous investissez parfois au mauvais endroit.
+            </p>
+          </div>
+
+          <div class="pain-item">
+            <div class="pain-icon">📉</div>
+            <h3>Vous ratez des tendances épidémiologiques critiques</h3>
+            <p>
+              Une maladie commence à se propager dans votre zone. Les signaux sont dans vos données. Mais vous ne les voyez pas. <strong>Vous réagissez trop tard. Quand ça aurait pu être évité.</strong>
+            </p>
+          </div>
+
+          <div class="pain-item">
+            <div class="pain-icon">💸</div>
+            <h3>Vous gaspillez des ressources précieuses</h3>
+            <p>
+              Trop de personnel le mardi. Pas assez le vendredi. Stock de médicaments mal réparti. Équipements sous-utilisés. <strong>Sans données précises, vous ne pouvez pas optimiser vos ressources.</strong>
+            </p>
+          </div>
+
+          <div class="pain-item">
+            <div class="pain-icon">📊</div>
+            <h3>Vos rapports ne convainquent personne</h3>
+            <p>
+              Les bailleurs veulent des preuves. Les ministères veulent des chiffres. Les partenaires veulent des visualisations claires. <strong>Mais vous présentez des tableaux Excel bruts que personne ne comprend vraiment.</strong>
+            </p>
+          </div>
+        </div>
+
+        <p class="douleur__punch" data-aos="zoom-in">
+          <strong>Dans un monde dirigé par les données, ceux qui ne savent pas les lire sont aveugles.</strong><br>
+          Et les aveugles ne peuvent pas guider.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. FAUSSES SOLUTIONS -->
+  <section class="fausses-solutions">
+    <div class="container">
+      <div class="fausses-solutions__content" data-aos="fade-up">
+        <h2>Pourquoi les autres approches échouent</h2>
+
+        <div class="fausse-solution" data-aos="fade-up" data-aos-delay="0">
+          <h3>❌ "On va tout faire avec Excel..."</h3>
+          <p>
+            Résultat : Vous passez des jours à créer des tableaux croisés dynamiques. Vous vous perdez dans les formules. Et au final, vos analyses restent superficielles. <strong>Excel n'est pas conçu pour de l'analyse de données médicales avancée.</strong>
+          </p>
+        </div>
+
+        <div class="fausse-solution" data-aos="fade-up" data-aos-delay="100">
+          <h3>❌ "On va embaucher un statisticien..."</h3>
+          <p>
+            Résultat : Le statisticien ne connaît rien à la santé. Il sort des chiffres corrects mathématiquement mais inutiles médicalement. Ou pire, il interprète mal parce qu'il ne comprend pas le contexte clinique. <strong>L'analyse de données de santé demande une double compétence.</strong>
+          </p>
+        </div>
+
+        <div class="fausse-solution" data-aos="fade-up" data-aos-delay="200">
+          <h3>❌ "On va acheter un logiciel d'analyse tout fait..."</h3>
+          <p>
+            Résultat : Le logiciel coûte une fortune. Il est conçu pour des contextes occidentaux. Il ne correspond pas aux réalités africaines. Personne dans votre équipe ne sait vraiment l'exploiter. <strong>Les outils génériques ne comprennent pas vos besoins spécifiques.</strong>
+          </p>
+        </div>
+
+        <p class="fausses-solutions__conclusion" data-aos="fade-up">
+          Ce dont vous avez besoin, c'est de <strong>Data Scientists qui sont AUSSI des professionnels de santé — et qui connaissent le contexte africain.</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. LA SOLUTION — MEDILAB TECH DATA -->
+  <section class="solution">
+    <div class="container">
+      <div class="solution__header text-center" data-aos="fade-up">
+        <h2>Comment MEDILAB TECH DATA transforme vos données en décisions</h2>
+        <p class="solution__subtitle">
+          Nous analysons vos données de santé avec les technologies les plus avancées (IA, Machine Learning, Python). Et nous vous livrons des insights actionnables, pas des chiffres incompréhensibles.
+        </p>
+      </div>
+
+      <div class="solution__modules">
+        
+        <div class="module-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="module-card__number">01</div>
+          <div class="module-card__icon">📊</div>
+          <h3>Analyse épidémiologique locale et régionale</h3>
+          <p>
+            Nous analysons vos données pour identifier les pathologies dominantes, les tendances saisonnières, les pics inhabituels, les populations à risque. <strong>Vous comprenez enfin ce qui se passe vraiment dans votre zone de couverture.</strong> Et vous pouvez agir en prévention, pas juste en réaction.
+          </p>
+        </div>
+
+        <div class="module-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="module-card__number">02</div>
+          <div class="module-card__icon">📈</div>
+          <h3>Tableaux de bord automatisés</h3>
+          <p>
+            Nous créons des dashboards interactifs qui se mettent à jour automatiquement. Consultations par jour. Pathologies par mois. Revenus par service. Taux d'occupation. Performance du personnel. <strong>Vous pilotez en temps réel avec des indicateurs clairs.</strong>
+          </p>
+        </div>
+
+        <div class="module-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="module-card__number">03</div>
+          <div class="module-card__icon">🤖</div>
+          <h3>Intelligence artificielle médicale adaptée au contexte africain</h3>
+          <p>
+            Nous utilisons des algorithmes d'IA entraînés sur des données africaines pour prédire des épidémies, optimiser la gestion des stocks, identifier des patients à risque. <strong>L'IA n'est plus réservée aux hôpitaux occidentaux. Elle est accessible ici, maintenant.</strong>
+          </p>
+        </div>
+
+        <div class="module-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="module-card__number">04</div>
+          <div class="module-card__icon">📑</div>
+          <h3>Rapports statistiques automatisés</h3>
+          <p>
+            Vous devez produire un rapport pour le ministère, une ONG, un bailleur ? <strong>Nous créons des templates qui génèrent automatiquement vos rapports chaque mois.</strong> Fini les 3 jours de calculs manuels. Tout est prêt en 1 clic.
+          </p>
+        </div>
+
+        <div class="module-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="module-card__number">05</div>
+          <div class="module-card__icon">🎨</div>
+          <h3>Visualisation intelligente des données</h3>
+          <p>
+            Graphiques interactifs. Cartes géographiques. Infographies professionnelles. Animations de tendances. <strong>Nous transformons vos chiffres en visuels qui parlent d'eux-mêmes.</strong> Vos présentations impressionnent. Vos rapports convainquent.
+          </p>
+        </div>
+
+        <div class="module-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="module-card__number">06</div>
+          <div class="module-card__icon">🎓</div>
+          <h3>Formation à l'interprétation des données</h3>
+          <p>
+            On ne vous livre pas juste des graphiques. <strong>On vous forme à les comprendre et à les utiliser pour prendre de meilleures décisions.</strong> Vous devenez autonome dans le pilotage par les données.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. BÉNÉFICES -->
+  <section class="benefices section--light">
+    <div class="container">
+      <div class="benefices__header text-center" data-aos="fade-up">
+        <h2>Ce qui change concrètement après DATA</h2>
+      </div>
+
+      <div class="grid grid--2">
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="0">
+          <span class="benefice-check">✓</span>
+          <p>Vous identifiez une épidémie naissante 3 semaines avant qu'elle explose... <strong>et vous agissez en prévention au lieu de subir en urgence</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="100">
+          <span class="benefice-check">✓</span>
+          <p>Vous optimisez votre planning de personnel selon les vraies tendances... <strong>et vous économisez 20% sur les coûts salariaux</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="200">
+          <span class="benefice-check">✓</span>
+          <p>Vous présentez des rapports visuels percutants aux bailleurs... <strong>et vous obtenez des financements que d'autres n'obtiennent pas</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="300">
+          <span class="benefice-check">✓</span>
+          <p>Vous anticipez les ruptures de stock avant qu'elles arrivent... <strong>et vous ne manquez plus jamais de médicaments essentiels</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="400">
+          <span class="benefice-check">✓</span>
+          <p>Vous prouvez votre impact avec des chiffres solides... <strong>et vous attirez des partenariats stratégiques</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="500">
+          <span class="benefice-check">✓</span>
+          <p>Vous pilotez avec des certitudes au lieu d'intuitions... <strong>et vos décisions deviennent 10 fois plus efficaces</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. TÉMOIGNAGE / PREUVE -->
+  <section class="story-proof section--dark">
+    <div class="container">
+      <div class="story-proof__content text-center" data-aos="fade-up">
+        <h2>Nous sommes Data Scientists ET professionnels de santé</h2>
+        <p style="font-size: 1.125rem; line-height: 1.8; color: var(--white-tech); max-width: 800px; margin: 0 auto var(--spacing-lg);">
+          Oumarou KONTA, fondateur de MEDILAB TECH, est <strong>infirmier d'État ET Data Scientist</strong>. Il maîtrise Python, Django, le Machine Learning. Mais il a aussi travaillé sur le terrain, dans des structures de santé africaines. <strong>Il comprend vos données parce qu'il comprend votre réalité.</strong>
+        </p>
+        <p style="font-size: 1.25rem; color: var(--green-med); font-weight: 600; max-width: 800px; margin: 0 auto;">
+          Nous ne faisons pas juste de la data science. Nous faisons de la data science MÉDICALE. Nuance.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. MARKETING NÉGATIF -->
+  <section class="negative-marketing">
+    <div class="container">
+      <div class="negative-marketing__content" data-aos="fade-up">
+        <h2>Ce service n'est PAS fait pour vous si...</h2>
+
+        <div class="negative-item" data-aos="fade-right" data-aos-delay="0">
+          <span class="negative-icon">❌</span>
+          <p>Vous pensez que "les données, c'est compliqué et inutile". <strong>Alors restez dans l'approximation. Mais ne vous plaignez pas quand d'autres prennent de meilleures décisions que vous.</strong></p>
+        </div>
+
+        <div class="negative-item" data-aos="fade-right" data-aos-delay="100">
+          <span class="negative-icon">❌</span>
+          <p>Vous n'avez aucune donnée à analyser. <strong>DATA fonctionne si vous avez déjà des données médicales (même sur papier, on peut les digitaliser). Sans données, on ne peut rien faire.</strong></p>
+        </div>
+
+        <div class="negative-item" data-aos="fade-right" data-aos-delay="200">
+          <span class="negative-icon">❌</span>
+          <p>Vous voulez juste des graphiques jolis sans comprendre ce qu'ils signifient. <strong>On ne fait pas du design. On fait de l'analyse stratégique. Si vous ne voulez pas comprendre, passez votre chemin.</strong></p>
+        </div>
+
+        <p class="negative-marketing__but" data-aos="fade-up">
+          <strong>Par contre, si vous voulez vraiment piloter avec intelligence...</strong><br>
+          Alors DATA va révolutionner votre manière de décider.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. OBJECTIONS -->
+  <section class="objections section--light">
+    <div class="container">
+      <div class="objections__header text-center" data-aos="fade-up">
+        <h2>Vos questions — Nos réponses</h2>
+      </div>
+
+      <div class="accordion">
+        
+        <div class="accordion__item">
+          <div class="accordion__header">
+            <h3>"C'est quoi la différence avec un simple rapport Excel ?"</h3>
+            <span class="accordion__icon">+</span>
+          </div>
+          <div class="accordion__content">
+            <p>
+              Un rapport Excel, c'est des chiffres bruts. <strong>Nous, on fait de l'analyse stratégique.</strong> On identifie les tendances cachées. On fait des prédictions. On croise des données que vous n'auriez jamais pensé à croiser. On utilise l'IA pour révéler ce que les humains ne voient pas. Excel ne peut pas faire ça.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <div class="accordion__header">
+            <h3>"Mes données sont sur papier, vous pouvez quand même analyser ?"</h3>
+            <span class="accordion__icon">+</span>
+          </div>
+          <div class="accordion__content">
+            <p>
+              Oui. <strong>On peut digitaliser vos données papier et ensuite les analyser.</strong> Ça prend un peu plus de temps au départ, mais après, tout devient automatique. Et vos anciennes données deviennent enfin exploitables.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <div class="accordion__header">
+            <h3>"Combien ça coûte ?"</h3>
+            <span class="accordion__icon">+</span>
+          </div>
+          <div class="accordion__content">
+            <p>
+              Ça dépend de la complexité de votre projet. Une analyse simple peut démarrer à partir de 100 000 FCFA. Un projet complet avec IA et tableaux de bord automatisés peut aller jusqu'à plusieurs millions. <strong>Contactez-nous pour un devis personnalisé gratuit.</strong> On évalue vos besoins et on vous propose une solution adaptée à votre budget.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <div class="accordion__header">
+            <h3>"Combien de temps ça prend ?"</h3>
+            <span class="accordion__icon">+</span>
+          </div>
+          <div class="accordion__content">
+            <p>
+              Entre 2 semaines et 2 mois selon l'ampleur du projet. <strong>Mais vous commencez à voir des premiers résultats dès la première semaine.</strong> On travaille de manière itérative : on vous montre des analyses progressivement, vous donnez votre feedback, on ajuste.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. GARANTIE -->
+  <section class="garantie section--dark">
+    <div class="container text-center">
+      <div class="garantie__content" data-aos="fade-up">
+        <div class="garantie__badge">🛡️</div>
+        <h2>Notre garantie insights actionnables</h2>
+        <p class="garantie__text">
+          Si les analyses qu'on vous livre ne vous permettent pas de prendre au moins 3 décisions concrètes pour améliorer votre structure, <strong>on refait l'analyse gratuitement avec un angle différent jusqu'à ce que vous ayez des insights vraiment utiles.</strong>
+        </p>
+        <p class="garantie__subtext">
+          Pourquoi on peut se permettre ça ? Parce qu'on a déjà analysé des milliers de données de santé. On sait extraire de la valeur. <strong>Vous n'avez aucun risque.</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. CTA FINAL -->
+  <section id="cta-final" class="cta-final-sales">
+    <div class="container text-center">
+      <div data-aos="fade-up">
+        <h2>Prêt(e) à transformer vos données en décisions ?</h2>
+        <p class="cta-final-sales__text">
+          Dans 3 mois, vous piloterez soit avec des certitudes basées sur des données solides...<br>
+          <strong>Soit toujours avec des intuitions et des approximations.</strong>
+        </p>
+        <div class="cta-final-sales__buttons">
+          <a href="https://wa.me/22370735295" class="btn btn--cta btn--large" target="_blank">
+            Oui, je veux exploiter mes données maintenant
+          </a>
+          <p class="cta-final-sales__note">
+            💬 Évaluation gratuite de vos besoins sur WhatsApp<br>
+            📱 +223 70 73 52 95
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__ecg">
+      <svg viewBox="0 0 1200 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,30 L300,30 L320,10 L340,50 L360,20 L380,40 L400,30 L700,30 L720,5 L740,55 L760,30 L1000,30 L1020,15 L1040,45 L1060,30 L1200,30"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__column">
+          <img src="assets/images/logo.png" alt="MEDILAB TECH" style="height: 50px; margin-bottom: 1rem;">
+          <p>La technologie au service de la santé</p>
+          <p><strong>Bamako, Mali — Afrique de l'Ouest</strong></p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"><span>📘</span></a>
+            <a href="#" aria-label="LinkedIn"><span>💼</span></a>
+            <a href="#" aria-label="Twitter"><span>🐦</span></a>
+            <a href="https://wa.me/22370735295" target="_blank" aria-label="WhatsApp"><span>💬</span></a>
+          </div>
+        </div>
+
+        <div class="footer__column">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="a-propos.html">À Propos</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="academy.html">ACADEMY</a></li>
+            <li><a href="solutions.html">SOLUTIONS</a></li>
+            <li><a href="data.html">DATA</a></li>
+            <li><a href="community.html">COMMUNITY</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4>Contact</h4>
+          <ul>
+            <li>📧 <a href="mailto:medilabtech223@gmail.com">medilabtech223@gmail.com</a></li>
+            <li>📱 <a href="https://wa.me/22370735295" target="_blank">+223 70 73 52 95</a></li>
+            <li>📍 N'Tomikirobougou, Bamako, Mali</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 MEDILAB TECH — La technologie au service de la santé — Bamako, Mali</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOTTANT -->
+  <a href="https://wa.me/22370735295" class="whatsapp-float" target="_blank" aria-label="Contacter sur WhatsApp">
+    <span>💬</span>
+  </a>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

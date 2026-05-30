@@ -1,0 +1,299 @@
+/*
+╔══════════════════════════════════════════════════════════════════════╗
+║                    MEDILAB TECH — PAGE SERVICES                     ║
+║            Service Details, Tableau Comparatif, CTA                 ║
+╚══════════════════════════════════════════════════════════════════════╝
+*/
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   HERO SERVICES
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.hero-services {
+  padding: 120px 0 80px;
+  position: relative;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-services__content h1 {
+  font-size: var(--text-hero);
+  color: var(--white-tech);
+  margin-bottom: var(--spacing-md);
+}
+
+.hero-services__subtitle {
+  font-size: 1.25rem;
+  color: var(--white-tech);
+  opacity: 0.95;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .hero-services {
+    padding: 100px 0 60px;
+    min-height: 40vh;
+  }
+
+  .hero-services__content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-services__subtitle {
+    font-size: 1rem;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   SERVICE DETAIL
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.service-detail {
+  padding: var(--spacing-xl) 0;
+}
+
+.service-detail__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-lg);
+  align-items: start;
+}
+
+@media (min-width: 1025px) {
+  .service-detail__grid {
+    grid-template-columns: 1.3fr 1fr;
+  }
+
+  .service-detail__grid--reverse {
+    grid-template-columns: 1fr 1.3fr;
+  }
+}
+
+.service-badge {
+  display: inline-block;
+  width: 60px;
+  height: 60px;
+  background: var(--gradient-green);
+  color: var(--blue-tech);
+  border-radius: var(--radius-circle);
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-sm);
+}
+
+.service-icon {
+  font-size: 4rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.service-detail__content h2 {
+  font-size: var(--text-h2);
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-sm);
+}
+
+.service-tagline {
+  font-size: 1.25rem;
+  color: var(--green-med);
+  font-weight: 600;
+  margin-bottom: var(--spacing-md);
+}
+
+.service-detail__content p {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: var(--steel-gray);
+  margin-bottom: var(--spacing-md);
+}
+
+.service-detail__content h3 {
+  font-size: 1.375rem;
+  color: var(--blue-tech);
+  margin-top: var(--spacing-md);
+  margin-bottom: var(--spacing-sm);
+}
+
+.service-list {
+  list-style: none;
+  margin: var(--spacing-md) 0;
+  padding: 0;
+}
+
+.service-list li {
+  padding-left: 32px;
+  position: relative;
+  margin-bottom: var(--spacing-sm);
+  line-height: 1.8;
+  color: var(--steel-gray);
+}
+
+.service-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--green-med);
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.service-cta {
+  margin-top: var(--spacing-lg);
+}
+
+/* Visual Cards */
+.service-detail__visual {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.service-visual-card {
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-md);
+  box-shadow: var(--shadow-card);
+  border: 2px solid transparent;
+  transition: var(--transition-smooth);
+}
+
+.service-visual-card:hover {
+  border-color: var(--green-med);
+  transform: translateX(8px);
+}
+
+.service-visual-card h4 {
+  font-size: 1.125rem;
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-sm);
+}
+
+.service-visual-card p {
+  color: var(--steel-gray);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.service-visual-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.service-visual-card ul li {
+  padding: 6px 0;
+  color: var(--steel-gray);
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   TABLEAU COMPARATIF
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.comparison {
+  background: var(--white-tech);
+  padding: var(--spacing-xl) 0;
+}
+
+.comparison-table {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.comparison-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #FFFFFF;
+  min-width: 800px;
+}
+
+.comparison-table thead {
+  background: var(--gradient-hero);
+}
+
+.comparison-table th {
+  padding: var(--spacing-md);
+  text-align: left;
+  color: var(--white-tech);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  border-bottom: 2px solid var(--green-med);
+}
+
+.comparison-table td {
+  padding: var(--spacing-md);
+  border-bottom: 1px solid rgba(0, 200, 150, 0.1);
+  color: var(--steel-gray);
+  line-height: 1.6;
+}
+
+.comparison-table tbody tr:hover {
+  background: rgba(0, 200, 150, 0.05);
+}
+
+.comparison-table td strong {
+  color: var(--blue-tech);
+  font-weight: 600;
+}
+
+.comparison-table .btn {
+  padding: 8px 20px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .comparison-table {
+    border-radius: 0;
+  }
+
+  .comparison-table th,
+  .comparison-table td {
+    padding: var(--spacing-sm);
+    font-size: 0.9rem;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   CTA SERVICES
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.cta-services {
+  padding: var(--spacing-xl) 0;
+}
+
+.cta-services h2 {
+  font-size: var(--text-h2);
+  color: var(--white-tech);
+  margin-bottom: var(--spacing-md);
+}
+
+.cta-services__text {
+  font-size: 1.125rem;
+  color: var(--white-tech);
+  opacity: 0.95;
+  max-width: 700px;
+  margin: 0 auto var(--spacing-lg);
+  line-height: 1.7;
+}
+
+.cta-services__buttons {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .cta-services__buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   FIN DU FICHIER SERVICES.CSS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */

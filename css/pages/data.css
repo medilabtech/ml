@@ -1,0 +1,565 @@
+/*
+╔══════════════════════════════════════════════════════════════════════╗
+║                    MEDILAB TECH — PAGE DATA                         ║
+║              Page de vente émotionnelle — DATA                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+*/
+
+/* Styles identiques à solutions.css — réutilisation */
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   HERO SALES
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.hero-sales {
+  padding: 140px 0 100px;
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-sales__badge {
+  display: inline-block;
+  background: var(--gradient-green);
+  color: var(--blue-tech);
+  padding: 8px 24px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: 1px;
+  margin-bottom: var(--spacing-md);
+}
+
+.hero-sales__content h1 {
+  font-size: var(--text-hero);
+  color: var(--white-tech);
+  margin-bottom: var(--spacing-md);
+  line-height: 1.15;
+}
+
+.hero-sales__content .highlight {
+  background: var(--gradient-gold);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-sales__subtitle {
+  font-size: 1.25rem;
+  color: var(--white-tech);
+  opacity: 0.95;
+  max-width: 800px;
+  margin: 0 auto var(--spacing-lg);
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .hero-sales {
+    padding: 120px 0 80px;
+    min-height: 60vh;
+  }
+
+  .hero-sales__content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-sales__subtitle {
+    font-size: 1rem;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   QUESTIONS OUI
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.questions-oui {
+  padding: var(--spacing-xl) 0;
+  background: #FFFFFF;
+}
+
+.questions-oui__content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.questions-oui__content h2 {
+  text-align: center;
+  font-size: var(--text-h2);
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-lg);
+}
+
+.question-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  background: var(--white-tech);
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--green-med);
+  transition: var(--transition-smooth);
+}
+
+.question-item:hover {
+  transform: translateX(8px);
+  box-shadow: var(--shadow-card);
+}
+
+.question-check {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  background: var(--gradient-green);
+  color: var(--blue-tech);
+  border-radius: var(--radius-circle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.question-item p {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--steel-gray);
+}
+
+.questions-oui__conclusion {
+  text-align: center;
+  font-size: 1.25rem;
+  color: var(--blue-tech);
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-md);
+  background: var(--gradient-green);
+  border-radius: var(--radius-md);
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   DOULEUR (PAIN LIST VERSION)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.douleur {
+  padding: var(--spacing-xl) 0;
+}
+
+.douleur__content h2 {
+  text-align: center;
+  font-size: var(--text-h2);
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-md);
+}
+
+.douleur__intro {
+  text-align: center;
+  font-size: 1.25rem;
+  color: var(--steel-gray);
+  max-width: 800px;
+  margin: 0 auto var(--spacing-lg);
+  line-height: 1.7;
+}
+
+.pain-list {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-md);
+}
+
+@media (min-width: 769px) {
+  .pain-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.pain-item {
+  background: #FFFFFF;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  border: 2px solid transparent;
+  transition: var(--transition-smooth);
+}
+
+.pain-item:hover {
+  border-color: var(--green-med);
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+}
+
+.pain-icon {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.pain-item h3 {
+  font-size: 1.375rem;
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-sm);
+}
+
+.pain-item p {
+  color: var(--steel-gray);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.douleur__punch {
+  text-align: center;
+  font-size: 1.375rem;
+  color: var(--blue-tech);
+  padding: var(--spacing-lg);
+  background: var(--white-tech);
+  border-radius: var(--radius-lg);
+  border: 3px solid var(--green-med);
+  line-height: 1.7;
+  max-width: 900px;
+  margin: var(--spacing-lg) auto 0;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   FAUSSES SOLUTIONS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.fausses-solutions {
+  padding: var(--spacing-xl) 0;
+  background: var(--white-tech);
+}
+
+.fausses-solutions__content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.fausses-solutions__content h2 {
+  text-align: center;
+  font-size: var(--text-h2);
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-lg);
+}
+
+.fausse-solution {
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  background: #FFFFFF;
+  border-radius: var(--radius-md);
+  border-left: 4px solid #C0392B;
+  box-shadow: var(--shadow-card);
+}
+
+.fausse-solution h3 {
+  font-size: 1.25rem;
+  color: #C0392B;
+  margin-bottom: var(--spacing-sm);
+}
+
+.fausse-solution p {
+  color: var(--steel-gray);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.fausses-solutions__conclusion {
+  text-align: center;
+  font-size: 1.25rem;
+  color: var(--blue-tech);
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-md);
+  background: var(--gradient-green);
+  border-radius: var(--radius-md);
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   SOLUTION (MODULES)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.solution {
+  padding: var(--spacing-xl) 0;
+  background: #FFFFFF;
+}
+
+.solution__header {
+  margin-bottom: var(--spacing-lg);
+  text-align: center;
+}
+
+.solution__header h2 {
+  font-size: var(--text-h2);
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-sm);
+}
+
+.solution__subtitle {
+  font-size: 1.125rem;
+  color: var(--steel-gray);
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.solution__modules {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.module-card {
+  background: var(--white-tech);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+  border: 2px solid transparent;
+  transition: var(--transition-smooth);
+  position: relative;
+  overflow: hidden;
+}
+
+.module-card:hover {
+  border-color: var(--green-med);
+  transform: translateX(8px);
+  box-shadow: var(--shadow-hover);
+}
+
+.module-card__number {
+  position: absolute;
+  top: var(--spacing-md);
+  right: var(--spacing-md);
+  width: 50px;
+  height: 50px;
+  background: var(--gradient-green);
+  color: var(--blue-tech);
+  border-radius: var(--radius-circle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 1.25rem;
+}
+
+.module-card__icon {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.module-card h3 {
+  font-size: 1.5rem;
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-sm);
+}
+
+.module-card p {
+  color: var(--steel-gray);
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   BÉNÉFICES
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.benefices {
+  padding: var(--spacing-xl) 0;
+}
+
+.benefices__header h2 {
+  font-size: var(--text-h2);
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-lg);
+}
+
+.benefice-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background: #FFFFFF;
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--green-med);
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-smooth);
+}
+
+.benefice-item:hover {
+  transform: translateX(8px);
+  box-shadow: var(--shadow-hover);
+}
+
+.benefice-check {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  background: var(--gradient-green);
+  color: var(--blue-tech);
+  border-radius: var(--radius-circle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.benefice-item p {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--steel-gray);
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   STORY PROOF
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.story-proof {
+  padding: var(--spacing-xl) 0;
+}
+
+.story-proof__content h2 {
+  text-align: center;
+  font-size: var(--text-h2);
+  color: var(--white-tech);
+  margin-bottom: var(--spacing-lg);
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   MARKETING NÉGATIF
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.negative-marketing {
+  padding: var(--spacing-xl) 0;
+  background: var(--white-tech);
+}
+
+.negative-marketing__content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.negative-marketing__content h2 {
+  text-align: center;
+  font-size: var(--text-h2);
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-lg);
+}
+
+.negative-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  background: #FFFFFF;
+  border-radius: var(--radius-md);
+  border-left: 4px solid #C0392B;
+  box-shadow: var(--shadow-card);
+}
+
+.negative-icon {
+  flex-shrink: 0;
+  font-size: 1.5rem;
+}
+
+.negative-item p {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--steel-gray);
+}
+
+.negative-marketing__but {
+  text-align: center;
+  font-size: 1.25rem;
+  color: var(--blue-tech);
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-md);
+  background: var(--gradient-green);
+  border-radius: var(--radius-md);
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   OBJECTIONS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.objections {
+  padding: var(--spacing-xl) 0;
+}
+
+.objections__header h2 {
+  font-size: var(--text-h2);
+  color: var(--blue-tech);
+  margin-bottom: var(--spacing-lg);
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   GARANTIE
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.garantie {
+  padding: var(--spacing-xl) 0;
+}
+
+.garantie__content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.garantie__badge {
+  font-size: 5rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.garantie__content h2 {
+  font-size: var(--text-h2);
+  color: var(--white-tech);
+  margin-bottom: var(--spacing-md);
+}
+
+.garantie__text {
+  font-size: 1.25rem;
+  color: var(--white-tech);
+  line-height: 1.8;
+  margin-bottom: var(--spacing-md);
+}
+
+.garantie__subtext {
+  font-size: 1rem;
+  color: var(--white-tech);
+  opacity: 0.9;
+  line-height: 1.7;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   CTA FINAL SALES
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.cta-final-sales {
+  padding: var(--spacing-xl) 0;
+  background: var(--gradient-hero);
+}
+
+.cta-final-sales h2 {
+  font-size: var(--text-h2);
+  color: var(--white-tech);
+  margin-bottom: var(--spacing-md);
+}
+
+.cta-final-sales__text {
+  font-size: 1.25rem;
+  color: var(--white-tech);
+  max-width: 800px;
+  margin: 0 auto var(--spacing-lg);
+  line-height: 1.7;
+}
+
+.cta-final-sales__buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.cta-final-sales__note {
+  font-size: 0.95rem;
+  color: var(--white-tech);
+  opacity: 0.9;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   FIN DU FICHIER DATA.CSS
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */

@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ACADEMY — Formations numériques pour professionnels de santé au Mali. Bureautique médicale, IA, analyse de données. Transformez votre pratique.">
+  <meta name="keywords" content="formation santé numérique Mali, bureautique médicale, IA santé Afrique">
+  <meta name="author" content="MEDILAB TECH">
+  
+  <title>ACADEMY — Formations Numériques pour Professionnels de Santé | MEDILAB TECH</title>
+  
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/academy.css">
+  
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader">
+    <img src="assets/images/logo.png" alt="MEDILAB TECH Logo" class="loader__logo">
+    <div class="loader__ecg">
+      <svg viewBox="0 0 1200 80" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 L200,40 L220,20 L240,60 L260,30 L280,50 L300,40 L500,40 L520,10 L540,70 L560,40 L800,40 L820,25 L840,55 L860,40 L1200,40"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar__container">
+      <a href="index.html" class="navbar__logo">
+        <img src="assets/images/logo.png" alt="MEDILAB TECH">
+      </a>
+
+      <ul class="navbar__menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="a-propos.html">À Propos</a></li>
+        <li class="dropdown">
+          <a href="services.html">Services</a>
+          <ul class="dropdown-menu">
+            <li><a href="academy.html" class="active">ACADEMY</a></li>
+            <li><a href="solutions.html">SOLUTIONS</a></li>
+            <li><a href="data.html">DATA</a></li>
+            <li><a href="community.html">COMMUNITY</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="navbar__actions">
+        <a href="https://wa.me/22370735295" class="btn btn--primary navbar__cta" target="_blank">Rejoindre</a>
+        <button class="navbar__hamburger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. HERO — HOOK PATTERN INTERRUPT -->
+  <section class="hero-sales section--dark">
+    <div class="container">
+      <div class="hero-sales__content text-center" data-aos="fade-up">
+        <div class="hero-sales__badge">ACADEMY</div>
+        <h1>
+          Tu maîtrises la médecine.<br>
+          Mais personne ne t'a jamais appris<br>
+          <span class="highlight">ce qui va vraiment décider de ta carrière.</span>
+        </h1>
+        <p class="hero-sales__subtitle">
+          Les compétences numériques ne sont plus optionnelles. Elles sont devenues le critère invisible qui sépare ceux qui avancent de ceux qui stagnent. Et tu le sais déjà.
+        </p>
+        <a href="#cta-final" class="btn btn--cta btn--large">Je veux transformer ma pratique maintenant</a>
+      </div>
+    </div>
+
+    <div class="ecg-separator ecg-separator--hero">
+      <svg viewBox="0 0 1200 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,30 L300,30 L320,10 L340,50 L360,20 L380,40 L400,30 L700,30 L720,5 L740,55 L760,30 L1000,30 L1020,15 L1040,45 L1060,30 L1200,30"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 2. QUESTIONS OUI — EMPATHIE PROFONDE -->
+  <section class="questions-oui">
+    <div class="container">
+      <div class="questions-oui__content" data-aos="fade-up">
+        <h2>Est-ce que ça te parle ?</h2>
+        
+        <div class="question-item" data-aos="fade-right" data-aos-delay="0">
+          <span class="question-check">✓</span>
+          <p>On t'a demandé de faire un rapport sur Excel... et tu as passé 3 heures à essayer de comprendre comment faire un tableau simple ?</p>
+        </div>
+
+        <div class="question-item" data-aos="fade-right" data-aos-delay="100">
+          <span class="question-check">✓</span>
+          <p>Tu as un collègue qui maîtrise l'outil informatique... et tu vois bien qu'il obtient plus d'opportunités, plus de respect, plus de reconnaissance ?</p>
+        </div>
+
+        <div class="question-item" data-aos="fade-right" data-aos-delay="200">
+          <span class="question-check">✓</span>
+          <p>Tu as postulé pour un poste ou une formation... et on t'a demandé un CV numérique professionnel que tu ne savais même pas comment créer ?</p>
+        </div>
+
+        <div class="question-item" data-aos="fade-right" data-aos-delay="300">
+          <span class="question-check">✓</span>
+          <p>Tu sens que le monde de la santé change... que tout devient digital... et tu as peur d'être laissé(e) de côté ?</p>
+        </div>
+
+        <div class="question-item" data-aos="fade-right" data-aos-delay="400">
+          <span class="question-check">✓</span>
+          <p>Tu veux progresser, publier des articles, monter en grade... mais tu bloques parce que tu ne maîtrises pas les outils numériques qu'on attend de toi ?</p>
+        </div>
+
+        <p class="questions-oui__conclusion" data-aos="fade-up">
+          <strong>Si tu as dit oui à au moins une de ces questions, tu es exactement au bon endroit.</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. AGITATION DE LA DOULEUR -->
+  <section class="douleur section--light">
+    <div class="container">
+      <div class="douleur__content" data-aos="fade-up">
+        <h2>Voici ce qui se passe vraiment</h2>
+        
+        <p class="douleur__intro">
+          Pendant que tu continues à travailler comme avant, <strong>le monde médical africain est en train de se diviser en deux catégories.</strong>
+        </p>
+
+        <div class="douleur__split">
+          <div class="douleur__block douleur__block--bad" data-aos="fade-right">
+            <h3>Ceux qui restent bloqués</h3>
+            <ul>
+              <li>Ils remplissent encore des registres à la main</li>
+              <li>Ils galèrent sur Word pour écrire un simple rapport</li>
+              <li>Ils perdent des heures sur des tâches qu'un outil pourrait faire en 5 minutes</li>
+              <li>Ils ont honte quand on leur demande d'utiliser un ordinateur devant leurs collègues</li>
+              <li>Ils voient les opportunités passer... et aller vers d'autres</li>
+            </ul>
+          </div>
+
+          <div class="douleur__block douleur__block--good" data-aos="fade-left">
+            <h3>Ceux qui avancent</h3>
+            <ul>
+              <li>Ils utilisent l'IA pour analyser des données médicales en quelques secondes</li>
+              <li>Ils créent des présentations PowerPoint qui impressionnent lors des réunions</li>
+              <li>Ils automatisent leurs rapports et gagnent des heures chaque semaine</li>
+              <li>Ils publient des articles scientifiques avec des outils numériques avancés</li>
+              <li>Ils obtiennent les promotions, les bourses, les opportunités internationales</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="douleur__punch" data-aos="zoom-in">
+          <strong>La question n'est pas "est-ce que je dois apprendre le numérique ?"</strong><br>
+          La question est : <em>"Combien de temps encore vais-je perdre avant de m'y mettre ?"</em>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. FAUSSES SOLUTIONS -->
+  <section class="fausses-solutions">
+    <div class="container">
+      <div class="fausses-solutions__content" data-aos="fade-up">
+        <h2>Pourquoi les autres solutions ne fonctionnent pas</h2>
+
+        <div class="fausse-solution" data-aos="fade-up" data-aos-delay="0">
+          <h3>❌ "Je vais apprendre tout seul sur YouTube"</h3>
+          <p>
+            Résultat : Tu regardes 15 vidéos différentes, chacune dit quelque chose de différent, tu ne sais pas par où commencer, tu abandonnes au bout de 2 semaines. <strong>YouTube ne te donnera jamais un parcours structuré adapté à la santé.</strong>
+          </p>
+        </div>
+
+        <div class="fausse-solution" data-aos="fade-up" data-aos-delay="100">
+          <h3>❌ "Je vais suivre une formation informatique classique"</h3>
+          <p>
+            Résultat : Le formateur ne connaît rien à la santé. Il t'apprend Word générique. Mais toi, tu as besoin de savoir comment créer un dossier patient, un protocole de soin, un rapport épidémiologique. <strong>Ce n'est pas la même chose.</strong>
+          </p>
+        </div>
+
+        <div class="fausse-solution" data-aos="fade-up" data-aos-delay="200">
+          <h3>❌ "Je vais demander à un collègue de m'expliquer"</h3>
+          <p>
+            Résultat : Ton collègue est occupé, il t'explique vite fait, tu comprends à moitié, tu n'oses pas trop redemander, tu restes bloqué(e) sur les mêmes problèmes pendant des mois. <strong>Apprendre par bribes ne construit jamais une vraie compétence.</strong>
+          </p>
+        </div>
+
+        <p class="fausses-solutions__conclusion" data-aos="fade-up">
+          Ce dont tu as besoin, c'est d'une <strong>formation conçue POUR les professionnels de santé, PAR des professionnels de santé qui maîtrisent aussi la tech.</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. AVERSION À LA PERTE -->
+  <section class="aversion section--dark">
+    <div class="container">
+      <div class="aversion__content text-center" data-aos="fade-up">
+        <h2>Voici ce que tu perds chaque jour que tu attends</h2>
+
+        <div class="grid grid--3">
+          <div class="loss-card" data-aos="zoom-in" data-aos-delay="0">
+            <div class="loss-card__icon">⏰</div>
+            <h3>Des heures de ta vie</h3>
+            <p>Chaque rapport fait à la main, chaque calcul refait 3 fois, chaque dossier perdu... c'est du temps que tu ne récupéreras jamais.</p>
+          </div>
+
+          <div class="loss-card" data-aos="zoom-in" data-aos-delay="100">
+            <div class="loss-card__icon">💼</div>
+            <h3>Des opportunités professionnelles</h3>
+            <p>Pendant que tu hésites, d'autres postulent, obtiennent des bourses, décrochent des postes internationaux... parce qu'ils maîtrisent ce que toi tu reportes à plus tard.</p>
+          </div>
+
+          <div class="loss-card" data-aos="zoom-in" data-aos-delay="200">
+            <div class="loss-card__icon">🎯</div>
+            <h3>Le respect de tes pairs</h3>
+            <p>Tu le vois dans leurs yeux quand tu galères sur un écran. Ce n'est pas de la moquerie. C'est de la pitié. Et ça fait plus mal.</p>
+          </div>
+        </div>
+
+        <p class="aversion__punch" data-aos="fade-up">
+          <strong>Le coût de l'inaction est toujours plus élevé que le coût de l'action.</strong><br>
+          Dans 6 mois, tu regretteras de ne pas avoir commencé aujourd'hui.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. LA SOLUTION — MEDILAB TECH ACADEMY -->
+  <section class="solution">
+    <div class="container">
+      <div class="solution__header text-center" data-aos="fade-up">
+        <h2>Voici comment MEDILAB TECH ACADEMY transforme ta pratique</h2>
+        <p class="solution__subtitle">
+          Une formation complète, structurée, pensée pour les professionnels de santé africains, par des professionnels de santé qui maîtrisent la tech.
+        </p>
+      </div>
+
+      <div class="solution__modules">
+        
+        <div class="module-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="module-card__number">01</div>
+          <div class="module-card__icon">📝</div>
+          <h3>Bureautique médicale professionnelle</h3>
+          <p>
+            <strong>Word médical :</strong> Rédiger des protocoles de soins, des rapports de garde, des notes médicales structurées — pas du Word générique.<br>
+            <strong>Excel médical :</strong> Créer des tableaux de suivi patients, calculer automatiquement des statistiques, gérer des stocks de médicaments.<br>
+            <strong>PowerPoint médical :</strong> Présenter des cas cliniques, créer des supports de formation qui marquent les esprits.
+          </p>
+        </div>
+
+        <div class="module-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="module-card__number">02</div>
+          <div class="module-card__icon">🤖</div>
+          <h3>Intelligence Artificielle appliquée à la santé</h3>
+          <p>
+            Utiliser l'IA pour analyser des symptômes, rechercher des informations médicales fiables, automatiser des tâches répétitives. <strong>L'IA n'est plus de la science-fiction. C'est un outil quotidien que tu dois maîtriser maintenant.</strong>
+          </p>
+        </div>
+
+        <div class="module-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="module-card__number">03</div>
+          <div class="module-card__icon">📊</div>
+          <h3>Analyse de données médicales</h3>
+          <p>
+            Transformer des chiffres bruts en insights actionnables. Comprendre les tendances. Prendre des décisions basées sur des données, pas sur des intuitions. <strong>C'est ce que font les meilleurs.</strong>
+          </p>
+        </div>
+
+        <div class="module-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="module-card__number">04</div>
+          <div class="module-card__icon">🔬</div>
+          <h3>Recherche scientifique numérique</h3>
+          <p>
+            Rechercher des articles médicaux, utiliser PubMed, Zotero, gérer ta bibliographie, rédiger un article scientifique avec les normes internationales. <strong>Pour ceux qui veulent publier et faire avancer la science.</strong>
+          </p>
+        </div>
+
+        <div class="module-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="module-card__number">05</div>
+          <div class="module-card__icon">📄</div>
+          <h3>CV médical numérique professionnel</h3>
+          <p>
+            Créer un CV qui impressionne, qui se démarque, qui ouvre des portes. Format international. Design moderne. Contenu optimisé. <strong>Parce que ton CV est ta première impression.</strong>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. BÉNÉFICES — PUCES PROMESSES -->
+  <section class="benefices section--light">
+    <div class="container">
+      <div class="benefices__header text-center" data-aos="fade-up">
+        <h2>Ce que tu vas accomplir après ACADEMY</h2>
+      </div>
+
+      <div class="grid grid--2">
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="0">
+          <span class="benefice-check">✓</span>
+          <p>Tu rédiges un rapport médical en 20 minutes au lieu de 2 heures... <strong>et tu rentres chez toi plus tôt chaque jour</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="100">
+          <span class="benefice-check">✓</span>
+          <p>Tu crées des tableaux Excel qui calculent automatiquement tes statistiques... <strong>et tu ne refais plus jamais de calcul à la main</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="200">
+          <span class="benefice-check">✓</span>
+          <p>Tu utilises l'IA pour rechercher des informations médicales en quelques secondes... <strong>et tu prends des décisions plus éclairées pour tes patients</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="300">
+          <span class="benefice-check">✓</span>
+          <p>Tu postules pour des opportunités internationales avec un CV qui impressionne... <strong>et tu décroches enfin les postes que tu mérites</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="400">
+          <span class="benefice-check">✓</span>
+          <p>Tu présentes un cas clinique avec un PowerPoint professionnel... <strong>et tes collègues te demandent comment tu as fait</strong></p>
+        </div>
+
+        <div class="benefice-item" data-aos="fade-right" data-aos-delay="500">
+          <span class="benefice-check">✓</span>
+          <p>Tu rédiges et publies ton premier article scientifique... <strong>et tu contribues à faire avancer la médecine africaine</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. STORYTELLING — PREUVE VIVANTE -->
+  <section class="story-proof section--dark">
+    <div class="container">
+      <div class="story-proof__content" data-aos="fade-up">
+        <h2>Je suis passé par là. Exactement là où tu es maintenant.</h2>
+
+        <div class="story-proof__grid">
+          <div class="story-proof__text">
+            <p>
+              Je m'appelle <strong>Oumarou KONTA</strong>. Je suis infirmier d'État. Diplômé de l'INFSS de Mopti.
+            </p>
+            <p>
+              Il y a quelques années, j'étais comme toi. Je maîtrisais mon métier. Mais face à un ordinateur, je me sentais perdu.
+            </p>
+            <p>
+              <strong>J'ai pris une décision qui a tout changé.</strong>
+            </p>
+            <p>
+              Entre deux gardes de nuit, pendant mes congés, les jours sans cours... j'ai appris. Python. Le développement web. L'analyse de données. Tout seul. Ligne par ligne. Erreur après erreur.
+            </p>
+            <p>
+              Aujourd'hui, je suis développeur Python/Django. Data Scientist. Étudiant en Master Imagerie Médicale. Et je forme des centaines de professionnels de santé.
+            </p>
+            <p>
+              <strong>Si j'ai pu le faire en partant de zéro, tu peux le faire aussi.</strong>
+            </p>
+            <p>
+              La différence ? Tu n'auras pas à galérer comme moi. Parce que je vais te donner le chemin direct. Sans détours. Sans perte de temps.
+            </p>
+          </div>
+
+          <div class="story-proof__image">
+            <img src="assets/images/founder1.png" alt="Oumarou KONTA — Fondateur MEDILAB TECH" class="founder-photo">
+            <p class="story-proof__caption">
+              <strong>Oumarou KONTA</strong><br>
+              Fondateur MEDILAB TECH<br>
+              Infirmier · Développeur · Data Scientist
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. MARKETING NÉGATIF -->
+  <section class="negative-marketing">
+    <div class="container">
+      <div class="negative-marketing__content" data-aos="fade-up">
+        <h2>Cette formation n'est PAS faite pour toi si...</h2>
+
+        <div class="negative-item" data-aos="fade-right" data-aos-delay="0">
+          <span class="negative-icon">❌</span>
+          <p>Tu cherches une solution magique qui va te transformer en expert tech en 2 jours sans effort. <strong>Ça n'existe pas. Et on ne te mentira jamais.</strong></p>
+        </div>
+
+        <div class="negative-item" data-aos="fade-right" data-aos-delay="100">
+          <span class="negative-icon">❌</span>
+          <p>Tu n'es pas prêt(e) à consacrer 2 à 5 heures par semaine pendant quelques semaines. <strong>Le résultat demande un minimum d'investissement en temps.</strong></p>
+        </div>
+
+        <div class="negative-item" data-aos="fade-right" data-aos-delay="200">
+          <span class="negative-icon">❌</span>
+          <p>Tu veux juste un certificat pour décorer ton CV sans vraiment apprendre. <strong>On ne forme pas pour le papier. On forme pour la transformation réelle.</strong></p>
+        </div>
+
+        <p class="negative-marketing__but" data-aos="fade-up">
+          <strong>Par contre, si tu es prêt(e) à t'investir, à appliquer, à transformer ta pratique...</strong><br>
+          Alors cette formation va changer ta vie professionnelle.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. OBJECTIONS CASSÉES -->
+  <section class="objections section--light">
+    <div class="container">
+      <div class="objections__header text-center" data-aos="fade-up">
+        <h2>Les questions que tu te poses (et nos réponses)</h2>
+      </div>
+
+      <div class="accordion">
+        
+        <div class="accordion__item">
+          <div class="accordion__header">
+            <h3>"Je n'ai pas le temps..."</h3>
+            <span class="accordion__icon">+</span>
+          </div>
+          <div class="accordion__content">
+            <p>
+              C'est exactement pour ça que tu DOIS faire cette formation. Parce qu'une fois formé(e), tu vas gagner des heures chaque semaine. Un rapport qui te prenait 2h te prendra 20 minutes. <strong>L'investissement en temps d'aujourd'hui te fait gagner du temps pour le reste de ta carrière.</strong>
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <div class="accordion__header">
+            <h3>"Je suis trop vieux/vieille pour apprendre l'informatique..."</h3>
+            <span class="accordion__icon">+</span>
+          </div>
+          <div class="accordion__content">
+            <p>
+              On a formé des professionnels de 50 ans et plus. Le problème n'est jamais l'âge. Le problème, c'est d'avoir eu des formateurs qui ne savent pas expliquer simplement. <strong>Avec la bonne méthode, n'importe qui peut apprendre à n'importe quel âge.</strong>
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <div class="accordion__header">
+            <h3>"C'est trop cher pour moi..."</h3>
+            <span class="accordion__icon">+</span>
+          </div>
+          <div class="accordion__content">
+            <p>
+              Combien te coûte le fait de ne pas maîtriser ces compétences ? Combien d'opportunités as-tu déjà laissées passer ? Combien d'heures perds-tu chaque semaine ? <strong>Cette formation n'est pas une dépense. C'est un investissement qui se rembourse en quelques mois.</strong> Et on propose des facilités de paiement.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <div class="accordion__header">
+            <h3>"Je peux apprendre tout seul sur Internet..."</h3>
+            <span class="accordion__icon">+</span>
+          </div>
+          <div class="accordion__content">
+            <p>
+              Oui, tu peux. Dans 2 ans. En regardant 500 vidéos YouTube contradictoires. En abandonnant 10 fois. En ne sachant jamais si tu es sur le bon chemin. <strong>Ou tu peux suivre un parcours structuré, validé, adapté à la santé, et atteindre ton objectif en quelques semaines.</strong> Ton choix.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. GARANTIE -->
+  <section class="garantie section--dark">
+    <div class="container text-center">
+      <div class="garantie__content" data-aos="fade-up">
+        <div class="garantie__badge">🛡️</div>
+        <h2>Notre garantie transformation</h2>
+        <p class="garantie__text">
+          Si après 3 semaines de formation assidue, tu ne constates aucune amélioration dans ta pratique quotidienne, <strong>on reprend tout depuis le début avec toi gratuitement jusqu'à ce que tu maîtrises.</strong>
+        </p>
+        <p class="garantie__subtext">
+          Pourquoi on peut se permettre ça ? Parce qu'on sait que notre méthode fonctionne. On l'a testée sur des centaines de professionnels. <strong>Tu n'as littéralement aucun risque.</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. URGENCE ET RARETÉ -->
+  <section class="urgence">
+    <div class="container">
+      <div class="urgence__content text-center" data-aos="fade-up">
+        <h2>Places limitées — Session en cours</h2>
+        <p class="urgence__text">
+          Nous ne prenons que <strong>20 participants maximum par session</strong> pour garantir un suivi personnalisé et des résultats concrets. <strong>La prochaine session démarre dans 2 semaines.</strong>
+        </p>
+        <div class="urgence__countdown">
+          <div class="countdown-item">
+            <div class="countdown-number">7</div>
+            <div class="countdown-label">places restantes</div>
+          </div>
+        </div>
+        <p class="urgence__warning">
+          ⚠️ Les sessions se remplissent en moyenne en 5 jours. <strong>Si tu hésites trop longtemps, tu devras attendre 2 mois pour la session suivante.</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. CTA FINAL -->
+  <section id="cta-final" class="cta-final-sales section--dark">
+    <div class="container text-center">
+      <div data-aos="fade-up">
+        <h2>Prêt(e) à transformer ta pratique médicale ?</h2>
+        <p class="cta-final-sales__text">
+          Dans 3 mois, tu seras soit en train de maîtriser les outils numériques qui vont booster ta carrière...<br>
+          <strong>Soit en train de regretter de ne pas avoir agi aujourd'hui.</strong>
+        </p>
+        <div class="cta-final-sales__buttons">
+          <a href="https://wa.me/22370735295" class="btn btn--cta btn--large" target="_blank">
+            Oui, je veux rejoindre ACADEMY maintenant
+          </a>
+          <p class="cta-final-sales__note">
+            💬 Réponse immédiate sur WhatsApp — Conseiller disponible<br>
+            📱 +223 70 73 52 95
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__ecg">
+      <svg viewBox="0 0 1200 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,30 L300,30 L320,10 L340,50 L360,20 L380,40 L400,30 L700,30 L720,5 L740,55 L760,30 L1000,30 L1020,15 L1040,45 L1060,30 L1200,30"/>
+      </svg>
+    </div>
+
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__column">
+          <img src="assets/images/logo.png" alt="MEDILAB TECH" style="height: 50px; margin-bottom: 1rem;">
+          <p>La technologie au service de la santé</p>
+          <p><strong>Bamako, Mali — Afrique de l'Ouest</strong></p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"><span>📘</span></a>
+            <a href="#" aria-label="LinkedIn"><span>💼</span></a>
+            <a href="#" aria-label="Twitter"><span>🐦</span></a>
+            <a href="https://wa.me/22370735295" target="_blank" aria-label="WhatsApp"><span>💬</span></a>
+          </div>
+        </div>
+
+        <div class="footer__column">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="a-propos.html">À Propos</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="academy.html">ACADEMY</a></li>
+            <li><a href="solutions.html">SOLUTIONS</a></li>
+            <li><a href="data.html">DATA</a></li>
+            <li><a href="community.html">COMMUNITY</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4>Contact</h4>
+          <ul>
+            <li>📧 <a href="mailto:medilabtech223@gmail.com">medilabtech223@gmail.com</a></li>
+            <li>📱 <a href="https://wa.me/22370735295" target="_blank">+223 70 73 52 95</a></li>
+            <li>📍 N'Tomikirobougou, Bamako, Mali</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 MEDILAB TECH — La technologie au service de la santé — Bamako, Mali</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOTTANT -->
+  <a href="https://wa.me/22370735295" class="whatsapp-float" target="_blank" aria-label="Contacter sur WhatsApp">
+    <span>💬</span>
+  </a>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

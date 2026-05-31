@@ -43,16 +43,27 @@ document.querySelectorAll('.stats').forEach(stat => {
 });
 
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-// PARTICLES.JS — HERO (DESKTOP UNIQUEMENT)
+// PARTICLES.JS — HERO (DESKTOP + MOBILE)
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-if (window.innerWidth > 768 && document.getElementById('particles-js')) {
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// PARTICLES.JS — TOUTES LES PAGES
+// Se lance automatiquement si #particles-js existe sur la page
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+(function initParticles() {
+
+  const container = document.getElementById('particles-js');
+  if (!container) return; // page sans particles → on sort
+
+  const isMobile = window.innerWidth <= 768;
+  const isTablet = window.innerWidth <= 1024 && window.innerWidth > 768;
+
   particlesJS('particles-js', {
     particles: {
       number: {
-        value: 80,
+        value: isMobile ? 25 : isTablet ? 50 : 80,
         density: {
           enable: true,
-          value_area: 800
+          value_area: isMobile ? 500 : 800
         }
       },
       color: {
@@ -62,7 +73,7 @@ if (window.innerWidth > 768 && document.getElementById('particles-js')) {
         type: 'circle'
       },
       opacity: {
-        value: 0.5,
+        value: isMobile ? 0.35 : 0.5,
         random: true,
         anim: {
           enable: true,
@@ -71,24 +82,24 @@ if (window.innerWidth > 768 && document.getElementById('particles-js')) {
         }
       },
       size: {
-        value: 3,
+        value: isMobile ? 2 : 3,
         random: true,
         anim: {
-          enable: true,
+          enable: !isMobile,
           speed: 2,
           size_min: 0.1
         }
       },
       line_linked: {
         enable: true,
-        distance: 150,
+        distance: isMobile ? 80 : 150,
         color: '#00C896',
-        opacity: 0.3,
+        opacity: isMobile ? 0.2 : 0.3,
         width: 1
       },
       move: {
         enable: true,
-        speed: 2,
+        speed: isMobile ? 1 : 2,
         direction: 'none',
         random: false,
         straight: false,
@@ -100,11 +111,11 @@ if (window.innerWidth > 768 && document.getElementById('particles-js')) {
       detect_on: 'canvas',
       events: {
         onhover: {
-          enable: true,
+          enable: !isMobile,
           mode: 'grab'
         },
         onclick: {
-          enable: true,
+          enable: !isMobile,
           mode: 'push'
         },
         resize: true
@@ -112,19 +123,17 @@ if (window.innerWidth > 768 && document.getElementById('particles-js')) {
       modes: {
         grab: {
           distance: 140,
-          line_linked: {
-            opacity: 0.5
-          }
+          line_linked: { opacity: 0.5 }
         },
         push: {
           particles_nb: 4
         }
       }
     },
-    retina_detect: true
+    retina_detect: false
   });
-}
 
+})();
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 // AOS — ANIMATION ON SCROLL
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

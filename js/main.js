@@ -11,16 +11,13 @@
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 document.addEventListener('DOMContentLoaded', () => {
   const loader = document.querySelector('.loader');
-  
+
   if (loader) {
-    // Vérifier si le loader a déjà été affiché
     const loaderShown = sessionStorage.getItem('loaderShown');
-    
+
     if (loaderShown) {
-      // Déjà affiché dans cette session — masquer immédiatement
       loader.classList.add('hidden');
     } else {
-      // Première visite — afficher puis masquer après 1.5s
       setTimeout(() => {
         loader.classList.add('hidden');
         sessionStorage.setItem('loaderShown', 'true');
@@ -34,13 +31,15 @@ document.addEventListener('DOMContentLoaded', () => {
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 const navbar = document.querySelector('.navbar');
 
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 50) {
-    navbar.classList.add('scrolled');
-  } else {
-    navbar.classList.remove('scrolled');
-  }
-});
+if (navbar) {
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+  });
+}
 
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 // HAMBURGER MENU — MOBILE
@@ -49,19 +48,26 @@ const hamburger = document.querySelector('.navbar__hamburger');
 const navMenu = document.querySelector('.navbar__menu');
 
 if (hamburger && navMenu) {
+
   hamburger.addEventListener('click', () => {
     hamburger.classList.toggle('active');
     navMenu.classList.toggle('active');
     document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
   });
 
-  // Fermer le menu au clic sur un lien
+  // Fermer le menu au clic sur un lien (sauf la flèche dropdown)
   const navLinks = document.querySelectorAll('.navbar__menu a');
   navLinks.forEach(link => {
     link.addEventListener('click', () => {
-      hamburger.classList.remove('active');
-      navMenu.classList.remove('active');
-      document.body.style.overflow = '';
+      // Ne pas fermer si c'est un lien de dropdown sur mobile
+      const isDropdownParent = link.closest('.dropdown') &&
+        link.parentElement.classList.contains('dropdown');
+
+      if (!isDropdownParent || window.innerWidth > 1024) {
+        hamburger.classList.remove('active');
+        navMenu.classList.remove('active');
+        document.body.style.overflow = '';
+      }
     });
   });
 
@@ -94,8 +100,7 @@ menuLinks.forEach(link => {
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', function (e) {
     const href = this.getAttribute('href');
-    
-    // Ignorer les liens vides ou "#"
+
     if (href === '#' || href === '') {
       e.preventDefault();
       return;
@@ -104,7 +109,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     const target = document.querySelector(href);
     if (target) {
       e.preventDefault();
-      const navbarHeight = navbar.offsetHeight;
+      const navbarHeight = navbar ? navbar.offsetHeight : 80;
       const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navbarHeight;
 
       window.scrollTo({
@@ -116,23 +121,44 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-// DROPDOWN MOBILE — TOGGLE AU CLIC
+// DROPDOWN — MOBILE (clic) + DESKTOP (hover CSS)
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-if (window.innerWidth <= 1024) {
-  const dropdowns = document.querySelectorAll('.dropdown > a');
-  
-  dropdowns.forEach(dropdown => {
-    dropdown.addEventListener('click', (e) => {
-      e.preventDefault();
-      const parent = dropdown.parentElement;
-      const menu = parent.querySelector('.dropdown-menu');
-      
-      if (menu) {
-        menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
-      }
+const dropdownLinks = document.querySelectorAll('.dropdown > a');
+
+dropdownLinks.forEach(link => {
+  link.addEventListener('click', (e) => {
+
+    // Desktop → laisser le CSS hover faire son travail
+    if (window.innerWidth > 1024) return;
+
+    const parent = link.parentElement;
+    const menu = parent.querySelector('.dropdown-menu');
+    if (!menu) return;
+
+    const isOpen = menu.classList.contains('open');
+
+    // Fermer tous les autres dropdowns ouverts
+    document.querySelectorAll('.dropdown-menu.open').forEach(m => {
+      m.classList.remove('open');
     });
+
+    if (!isOpen) {
+      // Menu fermé → ouvrir + bloquer navigation
+      e.preventDefault();
+      menu.classList.add('open');
+    }
+    // Menu déjà ouvert → laisser la navigation vers services.html
   });
-}
+});
+
+// Fermer dropdown mobile au clic en dehors
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('.dropdown')) {
+    document.querySelectorAll('.dropdown-menu.open').forEach(m => {
+      m.classList.remove('open');
+    });
+  }
+});
 
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 // SCROLL TO TOP — BOUTON (OPTIONNEL)
@@ -149,10 +175,7 @@ if (scrollTopBtn) {
   });
 
   scrollTopBtn.addEventListener('click', () => {
-    window.scrollTo({
-      top: 0,
-      behavior: 'smooth'
-    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 }
 

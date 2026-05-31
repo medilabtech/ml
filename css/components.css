@@ -23,7 +23,6 @@
   white-space: nowrap;
 }
 
-/* Bouton primaire (vert gradient) */
 .btn--primary {
   background: var(--gradient-green);
   color: var(--blue-tech);
@@ -37,7 +36,6 @@
   color: var(--blue-tech);
 }
 
-/* Bouton secondaire (outline vert) */
 .btn--secondary {
   background: transparent;
   color: var(--green-med);
@@ -50,7 +48,6 @@
   transform: translateY(-2px);
 }
 
-/* Bouton CTA urgence (gold gradient) */
 .btn--cta {
   background: var(--gradient-gold);
   color: var(--blue-tech);
@@ -66,7 +63,6 @@
   color: var(--blue-tech);
 }
 
-/* Bouton blanc (pour fonds sombres) */
 .btn--white {
   background: #FFFFFF;
   color: var(--blue-tech);
@@ -79,7 +75,6 @@
   border-color: #FFFFFF;
 }
 
-/* Bouton large (full width mobile) */
 .btn--large {
   padding: 18px 48px;
   font-size: 1.125rem;
@@ -89,6 +84,11 @@
   .btn--large {
     width: 100%;
     padding: 16px 24px;
+  }
+
+  .btn {
+    white-space: normal;
+    word-break: break-word;
   }
 }
 
@@ -120,7 +120,6 @@
 }
 
 .card__number {
-  display: inline-block;
   width: 40px;
   height: 40px;
   background: var(--gradient-green);
@@ -170,7 +169,7 @@
   top: 0;
   left: 0;
   width: 100%;
-  z-index: var(--z-navbar);
+  z-index: 9999;
   background: transparent;
   transition: var(--transition-smooth);
   padding: var(--spacing-sm) 0;
@@ -191,6 +190,12 @@
   padding: 0 var(--spacing-md);
 }
 
+@media (max-width: 480px) {
+  .navbar__container {
+    padding: 0 var(--spacing-sm);
+  }
+}
+
 .navbar__logo img {
   height: 50px;
   width: auto;
@@ -208,13 +213,14 @@
   gap: var(--spacing-md);
   list-style: none;
   margin: 0;
+  padding: 0;
 }
 
 .navbar__menu li {
   margin: 0;
 }
 
-.navbar__menu a {
+.navbar__menu > li > a {
   color: var(--blue-tech);
   font-family: var(--font-display);
   font-weight: 600;
@@ -222,60 +228,116 @@
   padding: 8px 16px;
   border-radius: var(--radius-sm);
   transition: var(--transition-fast);
+  display: block;
 }
 
-.navbar__menu a:hover,
-.navbar__menu a.active {
+.navbar__menu > li > a:hover,
+.navbar__menu > li > a.active {
   color: var(--green-med);
   background: rgba(0, 200, 150, 0.1);
 }
 
-/* Dropdown */
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   DROPDOWN
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 .dropdown {
   position: relative;
 }
 
-.dropdown-menu {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  background: #FFFFFF;
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-card);
-  min-width: 220px;
-  padding: var(--spacing-xs) 0;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(-10px);
-  transition: var(--transition-smooth);
-  z-index: var(--z-dropdown);
-  list-style: none;
-  margin: 0;
+/* ── DESKTOP (> 1024px) : hover CSS ── */
+@media (min-width: 1025px) {
+  .dropdown-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    background: #FFFFFF;
+    border-radius: var(--radius-md);
+    box-shadow: 0 8px 32px rgba(10, 31, 68, 0.2);
+    min-width: 220px;
+    padding: var(--spacing-xs) 0;
+    list-style: none;
+    margin: 0;
+    /* invisible par défaut */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: var(--transition-smooth);
+    z-index: 99999;
+    pointer-events: none;
+  }
+
+  .dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: all;
+  }
+
+  .dropdown-menu li {
+    margin: 0;
+  }
+
+  .dropdown-menu a {
+    display: block;
+    padding: 12px 20px;
+    color: var(--blue-tech);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: var(--transition-fast);
+  }
+
+  .dropdown-menu a:hover {
+    background: var(--green-med);
+    color: #FFFFFF;
+    padding-left: 28px;
+  }
 }
 
-.dropdown:hover .dropdown-menu {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
+/* ── MOBILE ET TABLETTE (≤ 1024px) : clic JS ── */
+@media (max-width: 1024px) {
+  .dropdown-menu {
+    display: none;
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    background: rgba(0, 0, 0, 0.15);
+    border-radius: var(--radius-sm);
+    margin: var(--spacing-xs) 0 var(--spacing-xs) var(--spacing-md);
+    padding: var(--spacing-xs) 0;
+    list-style: none;
+    width: 100%;
+    z-index: auto;
+  }
+
+  /* Ouvert par JS */
+  .dropdown-menu.open {
+    display: block;
+  }
+
+  .dropdown-menu li {
+    margin: 0;
+  }
+
+  .dropdown-menu a {
+    display: block;
+    padding: 10px 20px;
+    color: var(--white-tech) !important;
+    font-size: 0.9rem;
+    transition: var(--transition-fast);
+  }
+
+  .dropdown-menu a:hover {
+    background: rgba(0, 200, 150, 0.2);
+    color: var(--green-med) !important;
+    padding-left: 28px;
+  }
 }
 
-.dropdown-menu li {
-  margin: 0;
-}
-
-.dropdown-menu a {
-  display: block;
-  padding: 12px 20px;
-  color: var(--blue-tech);
-  border-radius: 0;
-}
-
-.dropdown-menu a:hover {
-  background: var(--green-med);
-  color: #FFFFFF;
-}
-
-/* Navbar actions */
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   NAVBAR ACTIONS + HAMBURGER
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 .navbar__actions {
   display: flex;
   align-items: center;
@@ -287,7 +349,6 @@
   font-size: 0.9rem;
 }
 
-/* Hamburger menu (mobile) */
 .navbar__hamburger {
   display: none;
   flex-direction: column;
@@ -306,6 +367,7 @@
   transition: var(--transition-smooth);
 }
 
+/* ── MENU MOBILE ── */
 @media (max-width: 1024px) {
   .navbar__menu {
     position: fixed;
@@ -320,42 +382,30 @@
     gap: var(--spacing-sm);
     transition: var(--transition-smooth);
     box-shadow: -5px 0 20px rgba(0, 0, 0, 0.3);
+    overflow-y: auto;
+    z-index: 9998;
   }
 
   .navbar__menu.active {
     right: 0;
   }
 
-  .navbar__menu a {
+  .navbar__menu > li > a {
     color: var(--white-tech);
     width: 100%;
   }
 
-  .navbar__menu a:hover,
-  .navbar__menu a.active {
+  .navbar__menu > li > a:hover,
+  .navbar__menu > li > a.active {
     background: rgba(0, 200, 150, 0.2);
     color: var(--green-med);
-  }
-
-  .dropdown-menu {
-    position: static;
-    opacity: 1;
-    visibility: visible;
-    transform: none;
-    box-shadow: none;
-    background: rgba(0, 0, 0, 0.2);
-    margin-top: var(--spacing-xs);
-  }
-
-  .dropdown-menu a {
-    color: var(--white-tech);
-    padding-left: 32px;
   }
 
   .navbar__hamburger {
     display: flex;
   }
 
+  /* Hamburger animé */
   .navbar__hamburger.active span:nth-child(1) {
     transform: rotate(45deg) translate(8px, 8px);
   }
@@ -421,6 +471,11 @@
   }
 }
 
+.footer__column {
+  min-width: 0;
+  overflow: hidden;
+}
+
 .footer__column h4 {
   color: var(--green-med);
   font-size: 1.125rem;
@@ -432,6 +487,9 @@
   color: var(--link-footer);
   font-size: 0.9rem;
   line-height: 1.8;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  max-width: 100%;
 }
 
 .footer__column ul {
@@ -447,6 +505,8 @@
 .footer__column a {
   color: var(--link-footer);
   transition: var(--transition-fast);
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .footer__column a:hover {
@@ -457,6 +517,7 @@
   display: flex;
   gap: var(--spacing-sm);
   margin-top: var(--spacing-sm);
+  flex-wrap: wrap;
 }
 
 .footer__social a {
@@ -488,6 +549,9 @@
   color: var(--link-footer);
   font-size: 0.875rem;
   margin: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  padding: 0 var(--spacing-sm);
 }
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -514,12 +578,12 @@
   animation: ecgAnimate 3s linear infinite;
 }
 
-/* ECG dans le hero — positionné en bas */
 .ecg-separator--hero {
   position: absolute;
   bottom: 0;
   left: 0;
-  z-index: 1;
+  z-index: 3;
+  width: 100%;
 }
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -536,7 +600,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  z-index: var(--z-loader);
+  z-index: 100000;
   transition: opacity 0.5s ease, visibility 0.5s ease;
 }
 
@@ -573,9 +637,7 @@
 }
 
 @keyframes ecgAnimateOnce {
-  to {
-    stroke-dashoffset: 0;
-  }
+  to { stroke-dashoffset: 0; }
 }
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -585,7 +647,7 @@
   position: fixed;
   bottom: 24px;
   right: 24px;
-  z-index: var(--z-whatsapp);
+  z-index: 8888;
   width: 60px;
   height: 60px;
   background: var(--whatsapp-green);
@@ -605,7 +667,6 @@
   color: #FFFFFF;
 }
 
-/* Tooltip WhatsApp */
 .whatsapp-float::before {
   content: "Parler à un conseiller";
   position: absolute;
@@ -641,6 +702,18 @@
     display: none;
   }
 }
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   Z-INDEX — ORDRE D'EMPILEMENT GLOBAL
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+
+/* Loader        → 100000  */
+/* Dropdown menu → 99999   */
+/* Navbar        → 9999    */
+/* WhatsApp      → 8888    */
+/* ECG hero      → 3       */
+/* Hero content  → 2       */
+/* Particles     → 0       */
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    FIN DU FICHIER COMPONENTS.CSS

@@ -6,6 +6,19 @@
 */
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   SÉCURITÉ GLOBALE ANTI-DÉBORDEMENT
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0; /* ← clé pour flexbox/grid sans débordement */
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    HERO CONTACT
    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 .hero-contact {
@@ -15,12 +28,20 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 100%;
+  overflow: hidden; /* ← bloque tout enfant qui dépasse */
+}
+
+.hero-contact .container {
+  width: 100%;
+  max-width: 1200px;
 }
 
 .hero-contact__content h1 {
   font-size: var(--text-hero);
   color: var(--white-tech);
   margin-bottom: var(--spacing-md);
+  word-break: break-word;
 }
 
 .hero-contact__subtitle {
@@ -30,6 +51,7 @@
   max-width: 700px;
   margin: 0 auto;
   line-height: 1.7;
+  word-break: break-word;
 }
 
 @media (max-width: 768px) {
@@ -39,11 +61,12 @@
   }
 
   .hero-contact__content h1 {
-    font-size: 2rem;
+    font-size: 1.8rem;
   }
 
   .hero-contact__subtitle {
-    font-size: 1rem;
+    font-size: 0.95rem;
+    padding: 0 8px;
   }
 }
 
@@ -52,20 +75,36 @@
    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 .contact-methods {
   background: var(--white-tech);
-  padding: var(--spacing-xl) 0;
+  padding: var(--spacing-lg) 0; /* ← réduit de xl à lg */
+  width: 100%;
+  overflow: hidden;
 }
 
+.contact-methods .container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-sm);
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   CARTES CONTACT
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 .contact-card {
   background: #FFFFFF;
   border-radius: var(--radius-lg);
-  padding: var(--spacing-lg);
+  padding: var(--spacing-md); /* ← réduit de lg à md */
   box-shadow: var(--shadow-card);
   border: 2px solid transparent;
   transition: var(--transition-smooth);
   text-align: center;
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-md);
+  gap: var(--spacing-sm); /* ← réduit de md à sm */
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden; /* ← bloque tout débordement interne */
+  min-width: 0;
 }
 
 .contact-card:hover {
@@ -76,53 +115,68 @@
 
 .contact-card--highlight {
   border: 2px solid var(--green-med);
-  background: linear-gradient(135deg, rgba(0, 200, 150, 0.05) 0%, rgba(0, 212, 255, 0.05) 100%);
+  background: linear-gradient(
+    135deg,
+    rgba(0, 200, 150, 0.05) 0%,
+    rgba(0, 212, 255, 0.05) 100%
+  );
 }
 
 .contact-card__icon {
-  font-size: 4rem;
-  margin-bottom: var(--spacing-sm);
+  font-size: 3rem; /* ← réduit de 4rem */
+  margin-bottom: 0;
 }
 
 .contact-card h3 {
-  font-size: 1.5rem;
+  font-size: 1.3rem; /* ← légèrement réduit */
   color: var(--blue-tech);
-  margin-bottom: var(--spacing-sm);
+  margin-bottom: 0;
+  word-break: break-word;
 }
 
 .contact-card p {
   color: var(--steel-gray);
   line-height: 1.7;
   flex-grow: 1;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  margin: 0;
 }
 
 .contact-card__note {
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   color: var(--steel-gray);
   background: var(--white-tech);
   padding: var(--spacing-sm);
   border-radius: var(--radius-sm);
-  margin-top: var(--spacing-sm);
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .contact-card__number {
   font-family: var(--font-data);
-  font-size: 1rem;
+  font-size: 0.95rem; /* ← réduit légèrement */
   color: var(--blue-tech);
   font-weight: 600;
   line-height: 1.8;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .contact-card__info {
   text-align: left;
   background: var(--white-tech);
-  padding: var(--spacing-md);
+  padding: var(--spacing-sm) var(--spacing-md);
   border-radius: var(--radius-md);
+  width: 100%;
+  overflow: hidden;
 }
 
 .contact-card__info p {
   margin-bottom: var(--spacing-sm);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .contact-card__info strong {
@@ -134,19 +188,82 @@
 .contact-card__info a {
   color: var(--green-med);
   font-weight: 500;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Bouton dans les cartes — éviter le débordement */
+.contact-card .btn {
+  white-space: normal; /* ← autorise le retour à la ligne */
+  word-break: break-word;
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
 }
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-   CARTE
+   RESPONSIVE CARTES
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+@media (max-width: 1024px) {
+  .contact-card {
+    padding: var(--spacing-md);
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-methods {
+    padding: var(--spacing-md) 0;
+  }
+
+  .contact-card {
+    padding: var(--spacing-sm) var(--spacing-md);
+    gap: var(--spacing-sm);
+  }
+
+  .contact-card__icon {
+    font-size: 2.5rem;
+  }
+
+  .contact-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .contact-card__info {
+    padding: var(--spacing-sm);
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-card {
+    padding: var(--spacing-sm);
+  }
+
+  .contact-card__number {
+    font-size: 0.85rem;
+  }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   CARTE / MAP
    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 .map-section {
-  padding: var(--spacing-xl) 0;
+  padding: var(--spacing-lg) 0;
   background: #FFFFFF;
+  width: 100%;
+  overflow: hidden;
+}
+
+.map-section .container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-sm);
 }
 
 .map-container {
+  width: 100%;
   max-width: 1000px;
-  margin: 0 auto;
+  margin: var(--spacing-md) auto 0;
   border-radius: var(--radius-md);
   overflow: hidden;
   box-shadow: var(--shadow-card);
@@ -154,17 +271,36 @@
 
 .map-container iframe {
   display: block;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 420px;
+  border: none;
+}
+
+@media (max-width: 768px) {
+  .map-container iframe {
+    height: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .map-container iframe {
+    height: 220px;
+  }
 }
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    FAQ ACCORDÉON
    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 .faq-contact {
-  padding: var(--spacing-xl) 0;
+  padding: var(--spacing-lg) 0;
+  width: 100%;
+  overflow: hidden;
 }
 
 .accordion {
   max-width: 800px;
+  width: 100%;
   margin: 0 auto;
 }
 
@@ -175,6 +311,7 @@
   box-shadow: var(--shadow-card);
   overflow: hidden;
   transition: var(--transition-smooth);
+  width: 100%;
 }
 
 .accordion__item:hover {
@@ -189,6 +326,7 @@
   cursor: pointer;
   background: var(--white-tech);
   transition: var(--transition-fast);
+  gap: var(--spacing-sm);
 }
 
 .accordion__header:hover {
@@ -196,10 +334,13 @@
 }
 
 .accordion__header h3 {
-  font-size: 1.125rem;
+  font-size: 1rem;
   color: var(--blue-tech);
   margin: 0;
   flex-grow: 1;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  min-width: 0; /* ← important pour flex */
 }
 
 .accordion__icon {
@@ -226,19 +367,46 @@
   color: var(--steel-gray);
   line-height: 1.8;
   margin: 0;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+  .accordion__header {
+    padding: var(--spacing-sm);
+  }
+
+  .accordion__header h3 {
+    font-size: 0.95rem;
+  }
+
+  .accordion__content p {
+    padding: 0 var(--spacing-sm) var(--spacing-sm);
+    font-size: 0.9rem;
+  }
 }
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    CTA CONTACT
    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 .cta-contact {
-  padding: var(--spacing-xl) 0;
+  padding: var(--spacing-lg) 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.cta-contact .container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-sm);
 }
 
 .cta-contact h2 {
   font-size: var(--text-h2);
   color: var(--white-tech);
   margin-bottom: var(--spacing-md);
+  word-break: break-word;
 }
 
 .cta-contact__text {
@@ -248,8 +416,42 @@
   max-width: 700px;
   margin: 0 auto var(--spacing-lg);
   line-height: 1.7;
+  word-break: break-word;
+  overflow-wrap: anywhere;
 }
 
-/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+.cta-contact .btn {
+  white-space: normal;
+  word-break: break-word;
+  max-width: 500px;
+  width: auto;
+}
+
+@media (max-width: 768px) {
+  .cta-contact h2 {
+    font-size: 1.6rem;
+  }
+
+  .cta-contact__text {
+    font-size: 1rem;
+    margin-bottom: var(--spacing-md);
+  }
+
+  .cta-contact .btn {
+    width: 100%;
+    max-width: 100%;
+    font-size: 0.95rem;
+    padding: 14px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cta-contact .btn {
+    font-size: 0.85rem;
+    padding: 12px 16px;
+  }
+}
+
+/*
    FIN DU FICHIER CONTACT.CSS
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+*/
